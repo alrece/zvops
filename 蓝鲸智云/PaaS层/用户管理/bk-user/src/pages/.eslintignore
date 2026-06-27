@@ -1,0 +1,10 @@
+dist
+public
+postcss.config.js
+bk.config.js
+paas-server
+mock-server
+
+src/views/organization/details/EditDetailsInfo.vue
+src/views/tenant/group-details/OperationDetails.vue
+src/common/bkui-form.js

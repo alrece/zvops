@@ -1,0 +1,21 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]: ZVOPS
+    - generic [ref=e6]:
+      - generic [ref=e7]: 01 CMDB 02 MONITOR 03 JOBS
+      - generic [ref=e8]: 04 WORKFLOW 05 SOPS 06 ITSM 07 AUDIT
+      - generic [ref=e9]:
+        - text: 用户管理 角色管理 菜单管理
+        - generic [ref=e10]: 部门管理 系统配置 字典管理
+      - generic [ref=e11]: 操作日志 登录日志
+  - generic [ref=e12]:
+    - generic [ref=e13]:
+      - generic [ref=e15]: 首页 CMDB 资产管理 新增资产
+      - generic [ref=e16]:
+        - generic [ref=e17]: ADMIN
+        - generic [ref=e18]: A
+    - generic [ref=e21]:
+      - text: 基本信息
+      - text: 位置信息
+      - text: 其他信息
+      - generic [ref=e22]: 提交 取消

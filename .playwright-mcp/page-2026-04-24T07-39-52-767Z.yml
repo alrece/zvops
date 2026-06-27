@@ -1,0 +1,425 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]: ZVOPS
+    - menubar [ref=e6]:
+      - menuitem "Operations" [expanded] [ref=e7]:
+        - generic [ref=e8] [cursor=pointer]:
+          - generic [ref=e9]: Operations
+          - img [ref=e11]
+        - menu [ref=e13]:
+          - menuitem "01 CMDB" [ref=e14] [cursor=pointer]
+          - menuitem "02 MONITOR" [ref=e15] [cursor=pointer]
+          - menuitem "03 JOBS" [ref=e16] [cursor=pointer]
+      - menuitem "Management" [ref=e17]:
+        - generic [ref=e18] [cursor=pointer]:
+          - generic [ref=e19]: Management
+          - img [ref=e21]
+      - menuitem "System" [ref=e23]:
+        - generic [ref=e24] [cursor=pointer]:
+          - generic [ref=e25]: System
+          - img [ref=e27]
+      - menuitem "Logs" [ref=e29]:
+        - generic [ref=e30] [cursor=pointer]:
+          - generic [ref=e31]: Logs
+          - img [ref=e33]
+  - generic [ref=e35]:
+    - generic [ref=e36]:
+      - navigation "Breadcrumb" [ref=e38]:
+        - generic [ref=e39]:
+          - link "首页" [ref=e40]
+          - text: /
+        - generic [ref=e41]:
+          - link "CMDB" [ref=e42]
+          - text: /
+        - link "资产管理" [ref=e44]
+      - generic [ref=e45]:
+        - generic [ref=e46]: ADMIN
+        - generic [ref=e47]: A
+    - main [ref=e48]:
+      - generic [ref=e50]:
+        - generic [ref=e51]:
+          - generic [ref=e53]:
+            - generic [ref=e54]: 总资产
+            - generic [ref=e55]: 1,284
+          - generic [ref=e57]:
+            - generic [ref=e58]: 运行中
+            - generic [ref=e59]: "856"
+          - generic [ref=e61]:
+            - generic [ref=e62]: 待分配
+            - generic [ref=e63]: "42"
+          - generic [ref=e65]:
+            - generic [ref=e66]: 维护中
+            - generic [ref=e67]: "67"
+          - generic [ref=e69]:
+            - generic [ref=e70]: 保修过期
+            - generic [ref=e71]: "15"
+        - generic [ref=e72]:
+          - generic [ref=e73]:
+            - textbox "资产编号/名称" [ref=e76]
+            - generic [ref=e78] [cursor=pointer]:
+              - generic:
+                - combobox [ref=e80]
+                - generic [ref=e81]: "类型: 全部"
+              - img [ref=e84]
+            - generic [ref=e87] [cursor=pointer]:
+              - generic:
+                - combobox [ref=e89]
+                - generic [ref=e90]: "状态: 全部"
+              - img [ref=e93]
+            - button "搜索" [ref=e95] [cursor=pointer]:
+              - generic [ref=e96]: 搜索
+            - button "重置" [ref=e97] [cursor=pointer]:
+              - generic [ref=e98]: 重置
+          - generic [ref=e99]:
+            - button "新增" [ref=e100] [cursor=pointer]:
+              - generic [ref=e101]: 新增
+            - button "导入" [ref=e102] [cursor=pointer]:
+              - generic [ref=e103]: 导入
+            - button "导出" [ref=e104] [cursor=pointer]:
+              - generic [ref=e105]: 导出
+            - button "批量删除" [ref=e106] [cursor=pointer]:
+              - generic [ref=e107]: 批量删除
+        - generic [ref=e109]:
+          - table [ref=e111]:
+            - rowgroup [ref=e123]:
+              - row "Select all rows 资产编号 名称 类型 状态 位置 IP 负责人 保修到期 操作" [ref=e124]:
+                - columnheader "Select all rows" [ref=e125]:
+                  - generic "Select all rows" [ref=e127] [cursor=pointer]:
+                    - generic [ref=e128]:
+                      - checkbox "Select all rows"
+                - columnheader "资产编号" [ref=e130]:
+                  - generic [ref=e131]: 资产编号
+                - columnheader "名称" [ref=e132]:
+                  - generic [ref=e133]: 名称
+                - columnheader "类型" [ref=e134]:
+                  - generic [ref=e135]: 类型
+                - columnheader "状态" [ref=e136]:
+                  - generic [ref=e137]: 状态
+                - columnheader "位置" [ref=e138]:
+                  - generic [ref=e139]: 位置
+                - columnheader "IP" [ref=e140]:
+                  - generic [ref=e141]: IP
+                - columnheader "负责人" [ref=e142]:
+                  - generic [ref=e143]: 负责人
+                - columnheader "保修到期" [ref=e144]:
+                  - generic [ref=e145]: 保修到期
+                - columnheader "操作" [ref=e146]:
+                  - generic [ref=e147]: 操作
+          - table [ref=e152]:
+            - rowgroup [ref=e164]:
+              - row "Select this row PS-2026-0001 web-prod-01 物理服务器 已上架 机房A/Rack03/Slot12 10.0.1.10 张三 2027-01-15 详情 编辑 删除" [ref=e165]:
+                - cell "Select this row" [ref=e166]:
+                  - generic "Select this row" [ref=e168] [cursor=pointer]:
+                    - generic [ref=e169]:
+                      - checkbox "Select this row"
+                - cell "PS-2026-0001" [ref=e171]:
+                  - generic [ref=e172]: PS-2026-0001
+                - cell "web-prod-01" [ref=e173]:
+                  - generic [ref=e174]: web-prod-01
+                - cell "物理服务器" [ref=e175]:
+                  - generic [ref=e176]: 物理服务器
+                - cell "已上架" [ref=e177]:
+                  - generic [ref=e180]: 已上架
+                - cell "机房A/Rack03/Slot12" [ref=e181]:
+                  - generic [ref=e182]: 机房A/Rack03/Slot12
+                - cell "10.0.1.10" [ref=e183]:
+                  - generic [ref=e184]: 10.0.1.10
+                - cell "张三" [ref=e185]:
+                  - generic [ref=e186]: 张三
+                - cell "2027-01-15" [ref=e187]:
+                  - generic [ref=e188]: 2027-01-15
+                - cell "详情 编辑 删除" [ref=e189]:
+                  - generic [ref=e190]:
+                    - button "详情" [ref=e191] [cursor=pointer]:
+                      - generic [ref=e192]: 详情
+                    - button "编辑" [ref=e193] [cursor=pointer]:
+                      - generic [ref=e194]: 编辑
+                    - button "删除" [ref=e195] [cursor=pointer]:
+                      - generic [ref=e196]: 删除
+              - row "Select this row PS-2026-0002 web-prod-02 物理服务器 已上架 机房A/Rack03/Slot13 10.0.1.11 张三 2027-01-15 详情 编辑 删除" [ref=e197]:
+                - cell "Select this row" [ref=e198]:
+                  - generic "Select this row" [ref=e200] [cursor=pointer]:
+                    - generic [ref=e201]:
+                      - checkbox "Select this row"
+                - cell "PS-2026-0002" [ref=e203]:
+                  - generic [ref=e204]: PS-2026-0002
+                - cell "web-prod-02" [ref=e205]:
+                  - generic [ref=e206]: web-prod-02
+                - cell "物理服务器" [ref=e207]:
+                  - generic [ref=e208]: 物理服务器
+                - cell "已上架" [ref=e209]:
+                  - generic [ref=e212]: 已上架
+                - cell "机房A/Rack03/Slot13" [ref=e213]:
+                  - generic [ref=e214]: 机房A/Rack03/Slot13
+                - cell "10.0.1.11" [ref=e215]:
+                  - generic [ref=e216]: 10.0.1.11
+                - cell "张三" [ref=e217]:
+                  - generic [ref=e218]: 张三
+                - cell "2027-01-15" [ref=e219]:
+                  - generic [ref=e220]: 2027-01-15
+                - cell "详情 编辑 删除" [ref=e221]:
+                  - generic [ref=e222]:
+                    - button "详情" [ref=e223] [cursor=pointer]:
+                      - generic [ref=e224]: 详情
+                    - button "编辑" [ref=e225] [cursor=pointer]:
+                      - generic [ref=e226]: 编辑
+                    - button "删除" [ref=e227] [cursor=pointer]:
+                      - generic [ref=e228]: 删除
+              - row "Select this row VS-2026-0003 db-master 虚拟服务器 已上架 机房B/VM 10.0.2.10 李四 2027-06-01 详情 编辑 删除" [ref=e229]:
+                - cell "Select this row" [ref=e230]:
+                  - generic "Select this row" [ref=e232] [cursor=pointer]:
+                    - generic [ref=e233]:
+                      - checkbox "Select this row"
+                - cell "VS-2026-0003" [ref=e235]:
+                  - generic [ref=e236]: VS-2026-0003
+                - cell "db-master" [ref=e237]:
+                  - generic [ref=e238]: db-master
+                - cell "虚拟服务器" [ref=e239]:
+                  - generic [ref=e240]: 虚拟服务器
+                - cell "已上架" [ref=e241]:
+                  - generic [ref=e244]: 已上架
+                - cell "机房B/VM" [ref=e245]:
+                  - generic [ref=e246]: 机房B/VM
+                - cell "10.0.2.10" [ref=e247]:
+                  - generic [ref=e248]: 10.0.2.10
+                - cell "李四" [ref=e249]:
+                  - generic [ref=e250]: 李四
+                - cell "2027-06-01" [ref=e251]:
+                  - generic [ref=e252]: 2027-06-01
+                - cell "详情 编辑 删除" [ref=e253]:
+                  - generic [ref=e254]:
+                    - button "详情" [ref=e255] [cursor=pointer]:
+                      - generic [ref=e256]: 详情
+                    - button "编辑" [ref=e257] [cursor=pointer]:
+                      - generic [ref=e258]: 编辑
+                    - button "删除" [ref=e259] [cursor=pointer]:
+                      - generic [ref=e260]: 删除
+              - row "Select this row VS-2026-0004 app-test-01 虚拟服务器 维护中 机房B/VM 10.0.2.20 王五 2027-03-20 详情 编辑 删除" [ref=e261]:
+                - cell "Select this row" [ref=e262]:
+                  - generic "Select this row" [ref=e264] [cursor=pointer]:
+                    - generic [ref=e265]:
+                      - checkbox "Select this row"
+                - cell "VS-2026-0004" [ref=e267]:
+                  - generic [ref=e268]: VS-2026-0004
+                - cell "app-test-01" [ref=e269]:
+                  - generic [ref=e270]: app-test-01
+                - cell "虚拟服务器" [ref=e271]:
+                  - generic [ref=e272]: 虚拟服务器
+                - cell "维护中" [ref=e273]:
+                  - generic [ref=e276]: 维护中
+                - cell "机房B/VM" [ref=e277]:
+                  - generic [ref=e278]: 机房B/VM
+                - cell "10.0.2.20" [ref=e279]:
+                  - generic [ref=e280]: 10.0.2.20
+                - cell "王五" [ref=e281]:
+                  - generic [ref=e282]: 王五
+                - cell "2027-03-20" [ref=e283]:
+                  - generic [ref=e284]: 2027-03-20
+                - cell "详情 编辑 删除" [ref=e285]:
+                  - generic [ref=e286]:
+                    - button "详情" [ref=e287] [cursor=pointer]:
+                      - generic [ref=e288]: 详情
+                    - button "编辑" [ref=e289] [cursor=pointer]:
+                      - generic [ref=e290]: 编辑
+                    - button "删除" [ref=e291] [cursor=pointer]:
+                      - generic [ref=e292]: 删除
+              - row "Select this row ST-2026-0005 san-primary 存储设备 已上架 机房A/Rack05/Slot01 10.0.1.50 张三 2026-12-01 详情 编辑 删除" [ref=e293]:
+                - cell "Select this row" [ref=e294]:
+                  - generic "Select this row" [ref=e296] [cursor=pointer]:
+                    - generic [ref=e297]:
+                      - checkbox "Select this row"
+                - cell "ST-2026-0005" [ref=e299]:
+                  - generic [ref=e300]: ST-2026-0005
+                - cell "san-primary" [ref=e301]:
+                  - generic [ref=e302]: san-primary
+                - cell "存储设备" [ref=e303]:
+                  - generic [ref=e304]: 存储设备
+                - cell "已上架" [ref=e305]:
+                  - generic [ref=e308]: 已上架
+                - cell "机房A/Rack05/Slot01" [ref=e309]:
+                  - generic [ref=e310]: 机房A/Rack05/Slot01
+                - cell "10.0.1.50" [ref=e311]:
+                  - generic [ref=e312]: 10.0.1.50
+                - cell "张三" [ref=e313]:
+                  - generic [ref=e314]: 张三
+                - cell "2026-12-01" [ref=e315]:
+                  - generic [ref=e316]: 2026-12-01
+                - cell "详情 编辑 删除" [ref=e317]:
+                  - generic [ref=e318]:
+                    - button "详情" [ref=e319] [cursor=pointer]:
+                      - generic [ref=e320]: 详情
+                    - button "编辑" [ref=e321] [cursor=pointer]:
+                      - generic [ref=e322]: 编辑
+                    - button "删除" [ref=e323] [cursor=pointer]:
+                      - generic [ref=e324]: 删除
+              - row "Select this row NW-2026-0006 core-switch-01 网络设备 已上架 机房A/Rack01/Slot20 10.0.0.1 李四 2028-06-01 详情 编辑 删除" [ref=e325]:
+                - cell "Select this row" [ref=e326]:
+                  - generic "Select this row" [ref=e328] [cursor=pointer]:
+                    - generic [ref=e329]:
+                      - checkbox "Select this row"
+                - cell "NW-2026-0006" [ref=e331]:
+                  - generic [ref=e332]: NW-2026-0006
+                - cell "core-switch-01" [ref=e333]:
+                  - generic [ref=e334]: core-switch-01
+                - cell "网络设备" [ref=e335]:
+                  - generic [ref=e336]: 网络设备
+                - cell "已上架" [ref=e337]:
+                  - generic [ref=e340]: 已上架
+                - cell "机房A/Rack01/Slot20" [ref=e341]:
+                  - generic [ref=e342]: 机房A/Rack01/Slot20
+                - cell "10.0.0.1" [ref=e343]:
+                  - generic [ref=e344]: 10.0.0.1
+                - cell "李四" [ref=e345]:
+                  - generic [ref=e346]: 李四
+                - cell "2028-06-01" [ref=e347]:
+                  - generic [ref=e348]: 2028-06-01
+                - cell "详情 编辑 删除" [ref=e349]:
+                  - generic [ref=e350]:
+                    - button "详情" [ref=e351] [cursor=pointer]:
+                      - generic [ref=e352]: 详情
+                    - button "编辑" [ref=e353] [cursor=pointer]:
+                      - generic [ref=e354]: 编辑
+                    - button "删除" [ref=e355] [cursor=pointer]:
+                      - generic [ref=e356]: 删除
+              - row "Select this row NW-2026-0007 fw-border 网络设备 维修中 机房A/Rack01/Slot22 — 李四 2027-09-15 详情 编辑 删除" [ref=e357]:
+                - cell "Select this row" [ref=e358]:
+                  - generic "Select this row" [ref=e360] [cursor=pointer]:
+                    - generic [ref=e361]:
+                      - checkbox "Select this row"
+                - cell "NW-2026-0007" [ref=e363]:
+                  - generic [ref=e364]: NW-2026-0007
+                - cell "fw-border" [ref=e365]:
+                  - generic [ref=e366]: fw-border
+                - cell "网络设备" [ref=e367]:
+                  - generic [ref=e368]: 网络设备
+                - cell "维修中" [ref=e369]:
+                  - generic [ref=e372]: 维修中
+                - cell "机房A/Rack01/Slot22" [ref=e373]:
+                  - generic [ref=e374]: 机房A/Rack01/Slot22
+                - cell "—" [ref=e375]:
+                  - generic [ref=e376]: —
+                - cell "李四" [ref=e377]:
+                  - generic [ref=e378]: 李四
+                - cell "2027-09-15" [ref=e379]:
+                  - generic [ref=e380]: 2027-09-15
+                - cell "详情 编辑 删除" [ref=e381]:
+                  - generic [ref=e382]:
+                    - button "详情" [ref=e383] [cursor=pointer]:
+                      - generic [ref=e384]: 详情
+                    - button "编辑" [ref=e385] [cursor=pointer]:
+                      - generic [ref=e386]: 编辑
+                    - button "删除" [ref=e387] [cursor=pointer]:
+                      - generic [ref=e388]: 删除
+              - row "Select this row PS-2026-0008 backup-srv 物理服务器 待分配 — — — 2028-01-01 详情 编辑 删除" [ref=e389]:
+                - cell "Select this row" [ref=e390]:
+                  - generic "Select this row" [ref=e392] [cursor=pointer]:
+                    - generic [ref=e393]:
+                      - checkbox "Select this row"
+                - cell "PS-2026-0008" [ref=e395]:
+                  - generic [ref=e396]: PS-2026-0008
+                - cell "backup-srv" [ref=e397]:
+                  - generic [ref=e398]: backup-srv
+                - cell "物理服务器" [ref=e399]:
+                  - generic [ref=e400]: 物理服务器
+                - cell "待分配" [ref=e401]:
+                  - generic [ref=e404]: 待分配
+                - cell "—" [ref=e405]:
+                  - generic [ref=e406]: —
+                - cell "—" [ref=e407]:
+                  - generic [ref=e408]: —
+                - cell "—" [ref=e409]:
+                  - generic [ref=e410]: —
+                - cell "2028-01-01" [ref=e411]:
+                  - generic [ref=e412]: 2028-01-01
+                - cell "详情 编辑 删除" [ref=e413]:
+                  - generic [ref=e414]:
+                    - button "详情" [ref=e415] [cursor=pointer]:
+                      - generic [ref=e416]: 详情
+                    - button "编辑" [ref=e417] [cursor=pointer]:
+                      - generic [ref=e418]: 编辑
+                    - button "删除" [ref=e419] [cursor=pointer]:
+                      - generic [ref=e420]: 删除
+              - row "Select this row PS-2026-0009 old-web-03 物理服务器 待退役 机房B/Rack02/Slot05 10.0.3.10 王五 2025-03-01 详情 编辑 删除" [ref=e421]:
+                - cell "Select this row" [ref=e422]:
+                  - generic "Select this row" [ref=e424] [cursor=pointer]:
+                    - generic [ref=e425]:
+                      - checkbox "Select this row"
+                - cell "PS-2026-0009" [ref=e427]:
+                  - generic [ref=e428]: PS-2026-0009
+                - cell "old-web-03" [ref=e429]:
+                  - generic [ref=e430]: old-web-03
+                - cell "物理服务器" [ref=e431]:
+                  - generic [ref=e432]: 物理服务器
+                - cell "待退役" [ref=e433]:
+                  - generic [ref=e436]: 待退役
+                - cell "机房B/Rack02/Slot05" [ref=e437]:
+                  - generic [ref=e438]: 机房B/Rack02/Slot05
+                - cell "10.0.3.10" [ref=e439]:
+                  - generic [ref=e440]: 10.0.3.10
+                - cell "王五" [ref=e441]:
+                  - generic [ref=e442]: 王五
+                - cell "2025-03-01" [ref=e443]:
+                  - generic [ref=e444]: 2025-03-01
+                - cell "详情 编辑 删除" [ref=e445]:
+                  - generic [ref=e446]:
+                    - button "详情" [ref=e447] [cursor=pointer]:
+                      - generic [ref=e448]: 详情
+                    - button "编辑" [ref=e449] [cursor=pointer]:
+                      - generic [ref=e450]: 编辑
+                    - button "删除" [ref=e451] [cursor=pointer]:
+                      - generic [ref=e452]: 删除
+              - row "Select this row VS-2026-0010 dev-sandbox 虚拟服务器 仓库暂存 — — — 2028-12-01 详情 编辑 删除" [ref=e453]:
+                - cell "Select this row" [ref=e454]:
+                  - generic "Select this row" [ref=e456] [cursor=pointer]:
+                    - generic [ref=e457]:
+                      - checkbox "Select this row"
+                - cell "VS-2026-0010" [ref=e459]:
+                  - generic [ref=e460]: VS-2026-0010
+                - cell "dev-sandbox" [ref=e461]:
+                  - generic [ref=e462]: dev-sandbox
+                - cell "虚拟服务器" [ref=e463]:
+                  - generic [ref=e464]: 虚拟服务器
+                - cell "仓库暂存" [ref=e465]:
+                  - generic [ref=e468]: 仓库暂存
+                - cell "—" [ref=e469]:
+                  - generic [ref=e470]: —
+                - cell "—" [ref=e471]:
+                  - generic [ref=e472]: —
+                - cell "—" [ref=e473]:
+                  - generic [ref=e474]: —
+                - cell "2028-12-01" [ref=e475]:
+                  - generic [ref=e476]: 2028-12-01
+                - cell "详情 编辑 删除" [ref=e477]:
+                  - generic [ref=e478]:
+                    - button "详情" [ref=e479] [cursor=pointer]:
+                      - generic [ref=e480]: 详情
+                    - button "编辑" [ref=e481] [cursor=pointer]:
+                      - generic [ref=e482]: 编辑
+                    - button "删除" [ref=e483] [cursor=pointer]:
+                      - generic [ref=e484]: 删除
+        - generic [ref=e487]:
+          - generic [ref=e488]: Total 1284
+          - generic [ref=e491] [cursor=pointer]:
+            - generic:
+              - combobox [ref=e493]
+              - generic [ref=e494]: 10/page
+            - img [ref=e497]
+          - button "Go to previous page" [disabled] [ref=e499]:
+            - generic:
+              - img
+          - list [ref=e500]:
+            - listitem "page 1" [ref=e501]: "1"
+            - listitem "page 2" [ref=e502] [cursor=pointer]: "2"
+            - listitem "page 3" [ref=e503] [cursor=pointer]: "3"
+            - listitem "page 4" [ref=e504] [cursor=pointer]: "4"
+            - listitem "page 5" [ref=e505] [cursor=pointer]: "5"
+            - listitem "page 6" [ref=e506] [cursor=pointer]: "6"
+            - listitem "Next 5 pages" [ref=e507] [cursor=pointer]:
+              - img
+            - listitem "page 129" [ref=e508] [cursor=pointer]: "129"
+          - button "Go to next page" [ref=e509] [cursor=pointer]:
+            - generic:
+              - img
+          - generic [ref=e510]:
+            - generic [ref=e511]: Go to
+            - spinbutton "Page" [ref=e514]: "1"

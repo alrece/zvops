@@ -1,0 +1,233 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e6]: ZVOPS
+    - generic [ref=e7]:
+      - generic [ref=e8] [cursor=pointer]: 运维操作 ▾
+      - generic:
+        - generic [ref=e9] [cursor=pointer]: 01 配置管理
+        - generic [ref=e10] [cursor=pointer]: 02 监控中心
+        - generic [ref=e11] [cursor=pointer]: 03 作业管理
+    - generic [ref=e12]:
+      - generic [ref=e13] [cursor=pointer]: 业务管理 ▾
+      - generic:
+        - generic [ref=e14] [cursor=pointer]: 04 工作流
+        - generic [ref=e15] [cursor=pointer]: 05 标准运维
+        - generic [ref=e16] [cursor=pointer]: 06 IT服务
+        - generic [ref=e17] [cursor=pointer]: 07 审计中心
+    - generic [ref=e18]:
+      - generic [ref=e19] [cursor=pointer]: 系统管理 ▾
+      - generic [ref=e20]:
+        - generic [ref=e21] [cursor=pointer]: 用户管理
+        - generic [ref=e22] [cursor=pointer]: 角色管理
+        - generic [ref=e23] [cursor=pointer]: 菜单管理
+        - generic [ref=e24] [cursor=pointer]: 部门管理
+        - generic [ref=e25] [cursor=pointer]: 系统配置
+        - generic [ref=e26] [cursor=pointer]: 字典管理
+    - generic [ref=e27]:
+      - generic [ref=e28] [cursor=pointer]: 日志管理 ▾
+      - generic:
+        - generic [ref=e29] [cursor=pointer]: 操作日志
+        - generic [ref=e30] [cursor=pointer]: 登录日志
+  - generic [ref=e31]:
+    - banner [ref=e32]:
+      - generic [ref=e33]:
+        - img [ref=e35] [cursor=pointer]
+        - navigation "Breadcrumb" [ref=e37]:
+          - generic [ref=e38]:
+            - link "首页" [ref=e39]
+            - text: /
+          - generic [ref=e40]:
+            - link "系统管理" [ref=e41]
+            - text: /
+          - link "用户管理" [ref=e43]
+      - generic [ref=e44]:
+        - generic [ref=e46]:
+          - img [ref=e48] [cursor=pointer]
+          - superscript [ref=e52]: "3"
+        - button "A Admin" [ref=e54] [cursor=pointer]:
+          - generic [ref=e55]: A
+          - generic [ref=e56]: Admin
+    - main [ref=e58]:
+      - generic [ref=e60]:
+        - generic [ref=e61]:
+          - generic [ref=e62]:
+            - textbox "用户名/昵称/手机号" [ref=e65]
+            - generic [ref=e67] [cursor=pointer]:
+              - generic:
+                - combobox [ref=e69]
+                - generic [ref=e70]: 状态
+              - img [ref=e73]
+            - button "搜索" [ref=e75] [cursor=pointer]:
+              - generic [ref=e76]: 搜索
+            - button "重置" [ref=e77] [cursor=pointer]:
+              - generic [ref=e78]: 重置
+          - generic [ref=e79]:
+            - button "新增" [ref=e80] [cursor=pointer]:
+              - generic [ref=e81]: 新增
+            - button "导出" [ref=e82] [cursor=pointer]:
+              - generic [ref=e83]: 导出
+        - generic [ref=e85]:
+          - table [ref=e87]:
+            - rowgroup [ref=e98]:
+              - row "Select all rows 用户ID 用户名 昵称 部门 手机号 状态 创建时间 操作" [ref=e99]:
+                - columnheader "Select all rows" [ref=e100]:
+                  - generic "Select all rows" [ref=e102] [cursor=pointer]:
+                    - generic [ref=e103]:
+                      - checkbox "Select all rows"
+                - columnheader "用户ID" [ref=e105]:
+                  - generic [ref=e106]: 用户ID
+                - columnheader "用户名" [ref=e107]:
+                  - generic [ref=e108]: 用户名
+                - columnheader "昵称" [ref=e109]:
+                  - generic [ref=e110]: 昵称
+                - columnheader "部门" [ref=e111]:
+                  - generic [ref=e112]: 部门
+                - columnheader "手机号" [ref=e113]:
+                  - generic [ref=e114]: 手机号
+                - columnheader "状态" [ref=e115]:
+                  - generic [ref=e116]: 状态
+                - columnheader "创建时间" [ref=e117]:
+                  - generic [ref=e118]: 创建时间
+                - columnheader "操作" [ref=e119]:
+                  - generic [ref=e120]: 操作
+          - table [ref=e125]:
+            - rowgroup [ref=e136]:
+              - row "Select this row 1 admin 超级管理员 研发部门 13800138000 正常 2026-01-01 00:00:00 编辑 删除 重置密码 分配角色" [ref=e137]:
+                - cell "Select this row" [ref=e138]:
+                  - generic "Select this row" [ref=e140] [cursor=pointer]:
+                    - generic [ref=e141]:
+                      - checkbox "Select this row"
+                - cell "1" [ref=e143]:
+                  - generic [ref=e144]: "1"
+                - cell "admin" [ref=e145]:
+                  - generic [ref=e146]: admin
+                - cell "超级管理员" [ref=e147]:
+                  - generic [ref=e148]: 超级管理员
+                - cell "研发部门" [ref=e149]:
+                  - generic [ref=e150]: 研发部门
+                - cell "13800138000" [ref=e151]:
+                  - generic [ref=e152]: "13800138000"
+                - cell "正常" [ref=e153]:
+                  - generic [ref=e156]: 正常
+                - cell "2026-01-01 00:00:00" [ref=e157]:
+                  - generic [ref=e158]: 2026-01-01 00:00:00
+                - cell "编辑 删除 重置密码 分配角色" [ref=e159]:
+                  - generic [ref=e160]:
+                    - button "编辑" [ref=e161] [cursor=pointer]:
+                      - generic [ref=e162]: 编辑
+                    - button "删除" [ref=e163] [cursor=pointer]:
+                      - generic [ref=e164]: 删除
+                    - button "重置密码" [ref=e165] [cursor=pointer]:
+                      - generic [ref=e166]: 重置密码
+                    - button "分配角色" [ref=e167] [cursor=pointer]:
+                      - generic [ref=e168]: 分配角色
+              - row "Select this row 2 zhangsan 张三 运维部门 13900139001 正常 2026-02-15 10:30:00 编辑 删除 重置密码 分配角色" [ref=e169]:
+                - cell "Select this row" [ref=e170]:
+                  - generic "Select this row" [ref=e172] [cursor=pointer]:
+                    - generic [ref=e173]:
+                      - checkbox "Select this row"
+                - cell "2" [ref=e175]:
+                  - generic [ref=e176]: "2"
+                - cell "zhangsan" [ref=e177]:
+                  - generic [ref=e178]: zhangsan
+                - cell "张三" [ref=e179]:
+                  - generic [ref=e180]: 张三
+                - cell "运维部门" [ref=e181]:
+                  - generic [ref=e182]: 运维部门
+                - cell "13900139001" [ref=e183]:
+                  - generic [ref=e184]: "13900139001"
+                - cell "正常" [ref=e185]:
+                  - generic [ref=e188]: 正常
+                - cell "2026-02-15 10:30:00" [ref=e189]:
+                  - generic [ref=e190]: 2026-02-15 10:30:00
+                - cell "编辑 删除 重置密码 分配角色" [ref=e191]:
+                  - generic [ref=e192]:
+                    - button "编辑" [ref=e193] [cursor=pointer]:
+                      - generic [ref=e194]: 编辑
+                    - button "删除" [ref=e195] [cursor=pointer]:
+                      - generic [ref=e196]: 删除
+                    - button "重置密码" [ref=e197] [cursor=pointer]:
+                      - generic [ref=e198]: 重置密码
+                    - button "分配角色" [ref=e199] [cursor=pointer]:
+                      - generic [ref=e200]: 分配角色
+              - row "Select this row 3 lisi 李四 网络部门 13900139002 正常 2026-02-20 14:15:00 编辑 删除 重置密码 分配角色" [ref=e201]:
+                - cell "Select this row" [ref=e202]:
+                  - generic "Select this row" [ref=e204] [cursor=pointer]:
+                    - generic [ref=e205]:
+                      - checkbox "Select this row"
+                - cell "3" [ref=e207]:
+                  - generic [ref=e208]: "3"
+                - cell "lisi" [ref=e209]:
+                  - generic [ref=e210]: lisi
+                - cell "李四" [ref=e211]:
+                  - generic [ref=e212]: 李四
+                - cell "网络部门" [ref=e213]:
+                  - generic [ref=e214]: 网络部门
+                - cell "13900139002" [ref=e215]:
+                  - generic [ref=e216]: "13900139002"
+                - cell "正常" [ref=e217]:
+                  - generic [ref=e220]: 正常
+                - cell "2026-02-20 14:15:00" [ref=e221]:
+                  - generic [ref=e222]: 2026-02-20 14:15:00
+                - cell "编辑 删除 重置密码 分配角色" [ref=e223]:
+                  - generic [ref=e224]:
+                    - button "编辑" [ref=e225] [cursor=pointer]:
+                      - generic [ref=e226]: 编辑
+                    - button "删除" [ref=e227] [cursor=pointer]:
+                      - generic [ref=e228]: 删除
+                    - button "重置密码" [ref=e229] [cursor=pointer]:
+                      - generic [ref=e230]: 重置密码
+                    - button "分配角色" [ref=e231] [cursor=pointer]:
+                      - generic [ref=e232]: 分配角色
+              - row "Select this row 4 wangwu 王五 测试部门 13900139003 停用 2026-03-01 09:00:00 编辑 删除 重置密码 分配角色" [ref=e233]:
+                - cell "Select this row" [ref=e234]:
+                  - generic "Select this row" [ref=e236] [cursor=pointer]:
+                    - generic [ref=e237]:
+                      - checkbox "Select this row"
+                - cell "4" [ref=e239]:
+                  - generic [ref=e240]: "4"
+                - cell "wangwu" [ref=e241]:
+                  - generic [ref=e242]: wangwu
+                - cell "王五" [ref=e243]:
+                  - generic [ref=e244]: 王五
+                - cell "测试部门" [ref=e245]:
+                  - generic [ref=e246]: 测试部门
+                - cell "13900139003" [ref=e247]:
+                  - generic [ref=e248]: "13900139003"
+                - cell "停用" [ref=e249]:
+                  - generic [ref=e252]: 停用
+                - cell "2026-03-01 09:00:00" [ref=e253]:
+                  - generic [ref=e254]: 2026-03-01 09:00:00
+                - cell "编辑 删除 重置密码 分配角色" [ref=e255]:
+                  - generic [ref=e256]:
+                    - button "编辑" [ref=e257] [cursor=pointer]:
+                      - generic [ref=e258]: 编辑
+                    - button "删除" [ref=e259] [cursor=pointer]:
+                      - generic [ref=e260]: 删除
+                    - button "重置密码" [ref=e261] [cursor=pointer]:
+                      - generic [ref=e262]: 重置密码
+                    - button "分配角色" [ref=e263] [cursor=pointer]:
+                      - generic [ref=e264]: 分配角色
+        - generic [ref=e267]:
+          - generic [ref=e268]: Total 86
+          - generic [ref=e271] [cursor=pointer]:
+            - generic:
+              - combobox [ref=e273]
+              - generic [ref=e274]: 10/page
+            - img [ref=e277]
+          - button "Go to previous page" [disabled] [ref=e279]:
+            - generic:
+              - img
+          - list [ref=e280]:
+            - listitem "page 1" [ref=e281]: "1"
+            - listitem "page 2" [ref=e282] [cursor=pointer]: "2"
+            - listitem "page 3" [ref=e283] [cursor=pointer]: "3"
+            - listitem "page 4" [ref=e284] [cursor=pointer]: "4"
+            - listitem "page 5" [ref=e285] [cursor=pointer]: "5"
+            - listitem "page 6" [ref=e286] [cursor=pointer]: "6"
+            - listitem "Next 5 pages" [ref=e287] [cursor=pointer]:
+              - img
+            - listitem "page 9" [ref=e288] [cursor=pointer]: "9"
+          - button "Go to next page" [ref=e289] [cursor=pointer]:
+            - generic:
+              - img

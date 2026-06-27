@@ -1,0 +1,204 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]: ZVOPS
+    - menubar [ref=e6]:
+      - menuitem "Operations" [ref=e7]:
+        - generic [ref=e8] [cursor=pointer]:
+          - generic [ref=e9]: Operations
+          - img [ref=e11]
+      - menuitem "Management" [ref=e13]:
+        - generic [ref=e14] [cursor=pointer]:
+          - generic [ref=e15]: Management
+          - img [ref=e17]
+      - menuitem "System" [ref=e19]:
+        - generic [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: System
+          - img [ref=e23]
+      - menuitem "Logs" [expanded] [ref=e25]:
+        - generic [ref=e26] [cursor=pointer]:
+          - generic [ref=e27]: Logs
+          - img [ref=e29]
+        - menu [ref=e31]:
+          - menuitem "操作日志" [ref=e32] [cursor=pointer]
+          - menuitem "登录日志" [ref=e33] [cursor=pointer]
+  - generic [ref=e34]:
+    - generic [ref=e35]:
+      - navigation "Breadcrumb" [ref=e37]:
+        - generic [ref=e38]:
+          - link "首页" [ref=e39]
+          - text: /
+        - generic [ref=e40]:
+          - link "系统监控" [ref=e41]
+          - text: /
+        - link "登录日志" [ref=e43]
+      - generic [ref=e44]:
+        - generic [ref=e45]: ADMIN
+        - generic [ref=e46]: A
+    - main [ref=e47]:
+      - generic [ref=e49]:
+        - generic [ref=e50]:
+          - generic [ref=e51]:
+            - textbox "登录账号" [ref=e54]
+            - generic [ref=e56] [cursor=pointer]:
+              - generic:
+                - combobox [ref=e58]
+                - generic [ref=e59]: 登录状态
+              - img [ref=e62]
+            - generic [ref=e64]:
+              - img [ref=e66]
+              - combobox "开始日期" [ref=e68]
+              - generic [ref=e69]: "-"
+              - combobox "结束日期" [ref=e70]
+            - button "搜索" [ref=e71] [cursor=pointer]:
+              - generic [ref=e72]: 搜索
+            - button "重置" [ref=e73] [cursor=pointer]:
+              - generic [ref=e74]: 重置
+          - generic [ref=e75]:
+            - button "清空" [ref=e76] [cursor=pointer]:
+              - generic [ref=e77]: 清空
+            - button "导出" [ref=e78] [cursor=pointer]:
+              - generic [ref=e79]: 导出
+            - button "解锁" [ref=e80] [cursor=pointer]:
+              - generic [ref=e81]: 解锁
+        - generic [ref=e83]:
+          - table [ref=e85]:
+            - rowgroup [ref=e96]:
+              - row "日志ID 登录账号 登录IP 登录地点 浏览器 操作系统 状态 提示消息 登录时间" [ref=e97]:
+                - columnheader "日志ID" [ref=e98]:
+                  - generic [ref=e99]: 日志ID
+                - columnheader "登录账号" [ref=e100]:
+                  - generic [ref=e101]: 登录账号
+                - columnheader "登录IP" [ref=e102]:
+                  - generic [ref=e103]: 登录IP
+                - columnheader "登录地点" [ref=e104]:
+                  - generic [ref=e105]: 登录地点
+                - columnheader "浏览器" [ref=e106]:
+                  - generic [ref=e107]: 浏览器
+                - columnheader "操作系统" [ref=e108]:
+                  - generic [ref=e109]: 操作系统
+                - columnheader "状态" [ref=e110]:
+                  - generic [ref=e111]: 状态
+                - columnheader "提示消息" [ref=e112]:
+                  - generic [ref=e113]: 提示消息
+                - columnheader "登录时间" [ref=e114]:
+                  - generic [ref=e115]: 登录时间
+          - table [ref=e120]:
+            - rowgroup [ref=e131]:
+              - row "1 admin 192.168.1.100 深圳 Chrome 125 Windows 11 成功 登录成功 2026-04-24 08:30:00" [ref=e132]:
+                - cell "1" [ref=e133]:
+                  - generic [ref=e134]: "1"
+                - cell "admin" [ref=e135]:
+                  - generic [ref=e136]: admin
+                - cell "192.168.1.100" [ref=e137]:
+                  - generic [ref=e138]: 192.168.1.100
+                - cell "深圳" [ref=e139]:
+                  - generic [ref=e140]: 深圳
+                - cell "Chrome 125" [ref=e141]:
+                  - generic [ref=e142]: Chrome 125
+                - cell "Windows 11" [ref=e143]:
+                  - generic [ref=e144]: Windows 11
+                - cell "成功" [ref=e145]:
+                  - generic [ref=e148]: 成功
+                - cell "登录成功" [ref=e149]:
+                  - generic [ref=e150]: 登录成功
+                - cell "2026-04-24 08:30:00" [ref=e151]:
+                  - generic [ref=e152]: 2026-04-24 08:30:00
+              - row "2 zhangsan 192.168.1.101 深圳 Chrome 125 Windows 11 成功 登录成功 2026-04-24 08:35:00" [ref=e153]:
+                - cell "2" [ref=e154]:
+                  - generic [ref=e155]: "2"
+                - cell "zhangsan" [ref=e156]:
+                  - generic [ref=e157]: zhangsan
+                - cell "192.168.1.101" [ref=e158]:
+                  - generic [ref=e159]: 192.168.1.101
+                - cell "深圳" [ref=e160]:
+                  - generic [ref=e161]: 深圳
+                - cell "Chrome 125" [ref=e162]:
+                  - generic [ref=e163]: Chrome 125
+                - cell "Windows 11" [ref=e164]:
+                  - generic [ref=e165]: Windows 11
+                - cell "成功" [ref=e166]:
+                  - generic [ref=e169]: 成功
+                - cell "登录成功" [ref=e170]:
+                  - generic [ref=e171]: 登录成功
+                - cell "2026-04-24 08:35:00" [ref=e172]:
+                  - generic [ref=e173]: 2026-04-24 08:35:00
+              - row "3 admin 10.0.0.55 未知 Firefox 120 Linux 失败 密码错误 2026-04-24 07:15:00" [ref=e174]:
+                - cell "3" [ref=e175]:
+                  - generic [ref=e176]: "3"
+                - cell "admin" [ref=e177]:
+                  - generic [ref=e178]: admin
+                - cell "10.0.0.55" [ref=e179]:
+                  - generic [ref=e180]: 10.0.0.55
+                - cell "未知" [ref=e181]:
+                  - generic [ref=e182]: 未知
+                - cell "Firefox 120" [ref=e183]:
+                  - generic [ref=e184]: Firefox 120
+                - cell "Linux" [ref=e185]:
+                  - generic [ref=e186]: Linux
+                - cell "失败" [ref=e187]:
+                  - generic [ref=e190]: 失败
+                - cell "密码错误" [ref=e191]:
+                  - generic [ref=e192]: 密码错误
+                - cell "2026-04-24 07:15:00" [ref=e193]:
+                  - generic [ref=e194]: 2026-04-24 07:15:00
+              - row "4 lisi 192.168.1.102 长沙 Safari 17 macOS 成功 登录成功 2026-04-23 18:00:00" [ref=e195]:
+                - cell "4" [ref=e196]:
+                  - generic [ref=e197]: "4"
+                - cell "lisi" [ref=e198]:
+                  - generic [ref=e199]: lisi
+                - cell "192.168.1.102" [ref=e200]:
+                  - generic [ref=e201]: 192.168.1.102
+                - cell "长沙" [ref=e202]:
+                  - generic [ref=e203]: 长沙
+                - cell "Safari 17" [ref=e204]:
+                  - generic [ref=e205]: Safari 17
+                - cell "macOS" [ref=e206]:
+                  - generic [ref=e207]: macOS
+                - cell "成功" [ref=e208]:
+                  - generic [ref=e211]: 成功
+                - cell "登录成功" [ref=e212]:
+                  - generic [ref=e213]: 登录成功
+                - cell "2026-04-23 18:00:00" [ref=e214]:
+                  - generic [ref=e215]: 2026-04-23 18:00:00
+              - row "5 test 45.33.32.156 未知 Python-urllib 未知 失败 账号不存在 2026-04-23 15:20:00" [ref=e216]:
+                - cell "5" [ref=e217]:
+                  - generic [ref=e218]: "5"
+                - cell "test" [ref=e219]:
+                  - generic [ref=e220]: test
+                - cell "45.33.32.156" [ref=e221]:
+                  - generic [ref=e222]: 45.33.32.156
+                - cell "未知" [ref=e223]:
+                  - generic [ref=e224]: 未知
+                - cell "Python-urllib" [ref=e225]:
+                  - generic [ref=e226]: Python-urllib
+                - cell "未知" [ref=e227]:
+                  - generic [ref=e228]: 未知
+                - cell "失败" [ref=e229]:
+                  - generic [ref=e232]: 失败
+                - cell "账号不存在" [ref=e233]:
+                  - generic [ref=e234]: 账号不存在
+                - cell "2026-04-23 15:20:00" [ref=e235]:
+                  - generic [ref=e236]: 2026-04-23 15:20:00
+        - generic [ref=e239]:
+          - generic [ref=e240]: Total 426
+          - generic [ref=e243] [cursor=pointer]:
+            - generic:
+              - combobox [ref=e245]
+              - generic [ref=e246]: 10/page
+            - img [ref=e249]
+          - button "Go to previous page" [disabled] [ref=e251]:
+            - generic:
+              - img
+          - list [ref=e252]:
+            - listitem "page 1" [ref=e253]: "1"
+            - listitem "page 2" [ref=e254] [cursor=pointer]: "2"
+            - listitem "page 3" [ref=e255] [cursor=pointer]: "3"
+            - listitem "page 4" [ref=e256] [cursor=pointer]: "4"
+            - listitem "page 5" [ref=e257] [cursor=pointer]: "5"
+            - listitem "page 6" [ref=e258] [cursor=pointer]: "6"
+            - listitem "Next 5 pages" [ref=e259] [cursor=pointer]:
+              - img
+            - listitem "page 43" [ref=e260] [cursor=pointer]: "43"
+          - button "Go to next page" [ref=e261] [cursor=pointer]:
+            - generic:
+              - img

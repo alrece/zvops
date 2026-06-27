@@ -1,0 +1,63 @@
+#
+# TencentBlueKing is pleased to support the open source community by making
+# 蓝鲸智云 - API 网关(BlueKing - APIGateway) available.
+# Copyright (C) 2025 Tencent. All rights reserved.
+# Licensed under the MIT License (the "License"); you may not use this file except
+# in compliance with the License. You may obtain a copy of the License at
+#
+#     http://opensource.org/licenses/MIT
+#
+# Unless required by applicable law or agreed to in writing, software distributed under
+# the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND,
+# either express or implied. See the License for the specific language governing permissions and
+# limitations under the License.
+#
+# We undertake not to change the open source license (MIT license) applicable
+# to the current version of the project delivered to anyone in the future.
+#
+from django.utils.encoding import smart_str
+
+from apigateway.core.models import JWT, Gateway
+from apigateway.utils.crypto import KeyGenerator, get_crypto
+
+
+class GatewayJWTHandler:
+    @staticmethod
+    def create_jwt(gateway: Gateway) -> JWT:
+        private_key, public_key = KeyGenerator().generate_rsa_key()
+
+        crypto = get_crypto()
+
+        return JWT.objects.create(
+            gateway=gateway,
+            # 使用加密数据，不保存明文的 private_key
+            # private_key=smart_str(private_key),
+            private_key="",
+            public_key=smart_str(public_key),
+            encrypted_private_key=crypto.encrypt(smart_str(private_key)),
+        )
+
+    @staticmethod
+    def update_jwt_key(gateway, private_key: bytes, public_key: bytes):
+        crypto = get_crypto()
+
+        jwt = JWT.objects.get(gateway=gateway)
+        jwt.public_key = smart_str(public_key)
+        jwt.encrypted_private_key = crypto.encrypt(smart_str(private_key))
+        jwt.save(update_fields=["public_key", "encrypted_private_key"])
+
+    @staticmethod
+    def get_private_key(gateway_id: int) -> str:
+        crypto = get_crypto()
+
+        jwt = JWT.objects.get(gateway_id=gateway_id)
+        return crypto.decrypt(jwt.encrypted_private_key)
+
+    @staticmethod
+    def is_jwt_key_changed(gateway, private_key: bytes, public_key: bytes) -> bool:
+        crypto = get_crypto()
+
+        jwt = JWT.objects.get(gateway=gateway)
+        return jwt.public_key != smart_str(public_key) or crypto.decrypt(jwt.encrypted_private_key) != smart_str(
+            private_key
+        )

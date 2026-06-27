@@ -1,0 +1,130 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]: ZVOPS
+    - menubar [ref=e6]:
+      - menuitem "运维操作" [expanded] [ref=e7]:
+        - generic [ref=e8] [cursor=pointer]:
+          - generic [ref=e9]: 运维操作
+          - img [ref=e11]
+        - menu [ref=e13]:
+          - menuitem "01 配置管理" [ref=e14] [cursor=pointer]
+          - menuitem "02 监控中心" [ref=e15] [cursor=pointer]
+          - menuitem "03 作业管理" [ref=e16] [cursor=pointer]
+      - menuitem "业务管理" [ref=e17]:
+        - generic [ref=e18] [cursor=pointer]:
+          - generic [ref=e19]: 业务管理
+          - img [ref=e21]
+      - menuitem "系统管理" [ref=e23]:
+        - generic [ref=e24] [cursor=pointer]:
+          - generic [ref=e25]: 系统管理
+          - img [ref=e27]
+      - menuitem "日志管理" [ref=e29]:
+        - generic [ref=e30] [cursor=pointer]:
+          - generic [ref=e31]: 日志管理
+          - img [ref=e33]
+  - generic [ref=e35]:
+    - generic [ref=e36]:
+      - navigation "Breadcrumb" [ref=e38]:
+        - generic [ref=e39]:
+          - link "首页" [ref=e40]
+          - text: /
+        - generic [ref=e41]:
+          - link "配置管理" [ref=e42]
+          - text: /
+        - generic [ref=e43]:
+          - link "自动发现" [ref=e44]
+          - text: /
+        - link "新建任务" [ref=e46]
+      - generic [ref=e47]:
+        - generic [ref=e48] [cursor=pointer]: ADMIN
+        - generic [ref=e49] [cursor=pointer]: A
+    - main [ref=e50]:
+      - generic [ref=e52]:
+        - generic [ref=e55]:
+          - button "Back Back" [ref=e56] [cursor=pointer]:
+            - generic "Back" [ref=e57]:
+              - img [ref=e59]
+            - generic [ref=e62]: Back
+          - separator [ref=e63]
+          - generic [ref=e64]: 新建发现任务
+        - generic [ref=e65]:
+          - generic [ref=e66]:
+            - generic [ref=e68]:
+              - generic [ref=e69]: "* 任务名称"
+              - textbox "* 任务名称" [ref=e73]:
+                - /placeholder: 请输入任务名称
+            - generic [ref=e75]:
+              - generic [ref=e76]: "* 发现协议"
+              - generic [ref=e79] [cursor=pointer]:
+                - generic:
+                  - combobox "* 发现协议" [ref=e81]
+                  - generic [ref=e82]: SNMP
+                - img [ref=e85]
+          - generic [ref=e87]:
+            - generic [ref=e88]: "* 目标网段"
+            - textbox "* 目标网段" [ref=e92]:
+              - /placeholder: 如 10.0.0.0/24，多个网段用逗号分隔
+          - separator [ref=e93]:
+            - generic [ref=e94]: 协议参数
+          - generic [ref=e95]:
+            - generic [ref=e97]:
+              - generic [ref=e98]: SNMP版本
+              - generic [ref=e101] [cursor=pointer]:
+                - generic:
+                  - combobox "SNMP版本" [ref=e103]
+                  - generic [ref=e104]: v2c
+                - img [ref=e107]
+            - generic [ref=e110]:
+              - generic [ref=e111]: 社区字符串
+              - textbox "社区字符串" [ref=e115]:
+                - /placeholder: public
+                - text: public
+          - generic [ref=e116]:
+            - generic [ref=e118]:
+              - generic [ref=e119]: 端口
+              - generic [ref=e121]:
+                - button "decrease number" [ref=e122] [cursor=pointer]:
+                  - img [ref=e124]
+                - button "increase number" [ref=e126] [cursor=pointer]:
+                  - img [ref=e128]
+                - spinbutton "端口" [ref=e132]: "161"
+            - generic [ref=e134]:
+              - generic [ref=e135]: 超时(秒)
+              - generic [ref=e137]:
+                - button "decrease number" [ref=e138] [cursor=pointer]:
+                  - img [ref=e140]
+                - button "increase number" [ref=e142] [cursor=pointer]:
+                  - img [ref=e144]
+                - spinbutton "超时(秒)" [ref=e148]: "5"
+            - generic [ref=e150]:
+              - generic [ref=e151]: 重试次数
+              - generic [ref=e153]:
+                - button "decrease number" [ref=e154] [cursor=pointer]:
+                  - img [ref=e156]
+                - button "increase number" [ref=e158] [cursor=pointer]:
+                  - img [ref=e160]
+                - spinbutton "重试次数" [ref=e164]: "2"
+          - separator [ref=e165]:
+            - generic [ref=e166]: 调度设置
+          - generic [ref=e167]:
+            - generic [ref=e169]:
+              - generic [ref=e170]: 执行方式
+              - radiogroup "执行方式" [ref=e172]:
+                - generic [ref=e173] [cursor=pointer]:
+                  - radio "手动执行" [checked] [ref=e175]
+                  - generic [ref=e177]: 手动执行
+                - generic [ref=e178] [cursor=pointer]:
+                  - radio "定时执行" [ref=e180]
+                  - generic [ref=e182]: 定时执行
+            - generic [ref=e184]:
+              - generic [ref=e185]: Cron表达式
+              - textbox "Cron表达式" [disabled] [ref=e189]:
+                - /placeholder: 0 0 2 * * ?
+          - generic [ref=e190]:
+            - generic [ref=e191]: 备注
+            - textbox "备注" [ref=e194]
+          - generic [ref=e196]:
+            - button "提交" [ref=e197] [cursor=pointer]:
+              - generic [ref=e198]: 提交
+            - button "取消" [ref=e199] [cursor=pointer]:
+              - generic [ref=e200]: 取消

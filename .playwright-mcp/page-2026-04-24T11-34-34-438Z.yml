@@ -1,0 +1,164 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e6]: ZVOPS
+    - generic [ref=e7]:
+      - generic [ref=e8] [cursor=pointer]: 运维操作 ▾
+      - generic [ref=e9]:
+        - generic [ref=e10]:
+          - generic [ref=e11] [cursor=pointer]: 01 配置管理 ▾
+          - generic [ref=e12]:
+            - generic [ref=e13] [cursor=pointer]: 仪表盘
+            - generic [ref=e14] [cursor=pointer]: 资产管理
+            - generic [ref=e15] [cursor=pointer]: 位置管理
+            - generic [ref=e16] [cursor=pointer]: 生命周期
+            - generic [ref=e17] [cursor=pointer]: 自动发现
+            - generic [ref=e18] [cursor=pointer]: 数据导入
+        - generic [ref=e19] [cursor=pointer]: 02 监控中心
+        - generic [ref=e20] [cursor=pointer]: 03 作业管理
+    - generic [ref=e21]:
+      - generic [ref=e22] [cursor=pointer]: 业务管理 ▾
+      - generic:
+        - generic [ref=e23] [cursor=pointer]: 04 工作流
+        - generic [ref=e24] [cursor=pointer]: 05 标准运维
+        - generic [ref=e25] [cursor=pointer]: 06 IT服务
+        - generic [ref=e26] [cursor=pointer]: 07 审计中心
+    - generic [ref=e27]:
+      - generic [ref=e28] [cursor=pointer]: 系统管理 ▾
+      - generic:
+        - generic [ref=e29] [cursor=pointer]: 用户管理
+        - generic [ref=e30] [cursor=pointer]: 角色管理
+        - generic [ref=e31] [cursor=pointer]: 菜单管理
+        - generic [ref=e32] [cursor=pointer]: 部门管理
+        - generic [ref=e33] [cursor=pointer]: 系统配置
+        - generic [ref=e34] [cursor=pointer]: 字典管理
+    - generic [ref=e35]:
+      - generic [ref=e36] [cursor=pointer]: 日志管理 ▾
+      - generic:
+        - generic [ref=e37] [cursor=pointer]: 操作日志
+        - generic [ref=e38] [cursor=pointer]: 登录日志
+  - generic [ref=e39]:
+    - banner [ref=e40]:
+      - generic [ref=e41]:
+        - img [ref=e43] [cursor=pointer]
+        - navigation "Breadcrumb" [ref=e45]:
+          - generic [ref=e46]:
+            - link "首页" [ref=e47]
+            - text: /
+          - generic [ref=e48]:
+            - link "配置管理" [ref=e49]
+            - text: /
+          - link "位置管理" [ref=e51]
+      - generic [ref=e52]:
+        - generic [ref=e54]:
+          - img [ref=e56] [cursor=pointer]
+          - superscript [ref=e60]: "3"
+        - button "A Admin" [ref=e62] [cursor=pointer]:
+          - generic [ref=e63]: A
+          - generic [ref=e64]: Admin
+    - main [ref=e66]:
+      - generic [ref=e67]:
+        - generic [ref=e69]:
+          - generic [ref=e71]:
+            - generic [ref=e72]: 位置树
+            - button "新增" [ref=e73] [cursor=pointer]:
+              - generic [ref=e74]: 新增
+          - generic [ref=e75]:
+            - textbox "搜索位置..." [ref=e78]
+            - tree [ref=e79]:
+              - treeitem "机房A" [expanded] [ref=e80]:
+                - generic [ref=e81] [cursor=pointer]:
+                  - img [ref=e83]
+                  - generic [ref=e85]: 机房A
+                - group [ref=e86]:
+                  - treeitem "Rack01" [expanded] [ref=e87]:
+                    - generic [ref=e88] [cursor=pointer]:
+                      - img [ref=e90]
+                      - generic [ref=e92]: Rack01
+                    - group [ref=e93]:
+                      - treeitem "Slot20 — core-switch-01" [expanded] [ref=e94]:
+                        - generic [ref=e96] [cursor=pointer]: Slot20 — core-switch-01
+                        - group
+                      - treeitem "Slot22 — fw-border" [expanded] [ref=e97]:
+                        - generic [ref=e99] [cursor=pointer]: Slot22 — fw-border
+                        - group
+                  - treeitem "Rack02" [expanded] [ref=e100]:
+                    - generic [ref=e102] [cursor=pointer]: Rack02
+                    - group
+                  - treeitem "Rack03" [expanded] [ref=e103]:
+                    - generic [ref=e105] [cursor=pointer]: Rack03
+                    - group
+                  - treeitem "Rack04" [expanded] [ref=e106]:
+                    - generic [ref=e108] [cursor=pointer]: Rack04
+                    - group
+                  - treeitem "Rack05" [expanded] [ref=e109]:
+                    - generic [ref=e111] [cursor=pointer]: Rack05
+                    - group
+              - treeitem "机房B" [expanded] [ref=e112]:
+                - generic [ref=e113] [cursor=pointer]:
+                  - img [ref=e115]
+                  - generic [ref=e117]: 机房B
+                - group [ref=e118]:
+                  - treeitem "Rack01" [expanded] [ref=e119]:
+                    - generic [ref=e121] [cursor=pointer]: Rack01
+                    - group
+                  - treeitem "Rack02" [expanded] [ref=e122]:
+                    - generic [ref=e124] [cursor=pointer]: Rack02
+                    - group
+        - generic [ref=e126]:
+          - generic [ref=e127]: 机房A / Rack01 — 设备分布
+          - generic [ref=e129]:
+            - generic [ref=e131]:
+              - generic [ref=e132]: Rack01
+              - generic [ref=e133] [cursor=pointer]:
+                - generic [ref=e134]: S42
+                - generic [ref=e135]: —
+              - generic [ref=e136] [cursor=pointer]:
+                - generic [ref=e137]: S41
+                - generic [ref=e138]: —
+              - generic [ref=e139] [cursor=pointer]:
+                - generic [ref=e140]: S40
+                - generic [ref=e141]: —
+              - generic [ref=e142] [cursor=pointer]:
+                - generic [ref=e143]: S22
+                - generic [ref=e144]: fw-border
+              - generic [ref=e145] [cursor=pointer]:
+                - generic [ref=e146]: S21
+                - generic [ref=e147]: —
+              - generic [ref=e148] [cursor=pointer]:
+                - generic [ref=e149]: S20
+                - generic [ref=e150]: core-switch-01
+              - generic [ref=e151] [cursor=pointer]:
+                - generic [ref=e152]: S19
+                - generic [ref=e153]: —
+              - generic [ref=e154] [cursor=pointer]:
+                - generic [ref=e155]: S2
+                - generic [ref=e156]: —
+              - generic [ref=e157] [cursor=pointer]:
+                - generic [ref=e158]: S1
+                - generic [ref=e159]: —
+            - generic [ref=e161]:
+              - generic [ref=e162]: "选中: Rack01 / Slot20"
+              - generic [ref=e163]:
+                - table [ref=e166]:
+                  - rowgroup [ref=e167]:
+                    - row "资产编号 NW-2026-0006 资产名称 core-switch-01" [ref=e168]:
+                      - cell "资产编号" [ref=e169]
+                      - cell "NW-2026-0006" [ref=e170]
+                      - cell "资产名称" [ref=e171]
+                      - cell "core-switch-01" [ref=e172]
+                    - row "资产类型 网络设备 状态 已上架" [ref=e173]:
+                      - cell "资产类型" [ref=e174]
+                      - cell "网络设备" [ref=e175]
+                      - cell "状态" [ref=e176]
+                      - cell "已上架" [ref=e177]:
+                        - generic [ref=e179]: 已上架
+                    - row "管理IP 10.0.0.1 负责人 李四" [ref=e180]:
+                      - cell "管理IP" [ref=e181]
+                      - cell "10.0.0.1" [ref=e182]
+                      - cell "负责人" [ref=e183]
+                      - cell "李四" [ref=e184]
+                - generic [ref=e185]:
+                  - button "查看详情" [ref=e186] [cursor=pointer]:
+                    - generic [ref=e187]: 查看详情
+                  - button "变更位置" [ref=e188] [cursor=pointer]:
+                    - generic [ref=e189]: 变更位置

@@ -1,0 +1,106 @@
+<template>
+    <scheme-tab
+        :tabs="tabs"
+        :active.sync="activeTab"
+    >
+        <template slot="tool">
+            <slot name="tool"></slot>
+        </template>
+        <section v-if="activeTab === 'edit'">
+            <scheme-header />
+            <single-scheme
+                ref="singleSchemeRef"
+                :scheme="renderBodyParam"
+                :minus-disable="true"
+                :plus-brother-disable="true"
+                :brothers="renderBodyParam.children"
+                :variable-list="variableList"
+                :function-list="functionList"
+                :api-list="apiList"
+                @update="handleUpdate"
+            />
+        </section>
+        <monaco
+            v-else
+            :read-only="true"
+            :value="bodyString"
+        />
+    </scheme-tab>
+</template>
+
+<script>
+    import {
+        defineComponent,
+        ref,
+        watch,
+        computed,
+        getCurrentInstance
+    } from 'vue'
+    import SchemeTab from '../common/scheme-tab'
+    import SchemeHeader from '../common/scheme-header'
+    import SingleScheme from '../common/single-scheme'
+    import Monaco from '@/components/monaco'
+    import {
+        parseScheme2Value
+    } from 'shared/api'
+
+    export default defineComponent({
+        components: {
+            SchemeTab,
+            SchemeHeader,
+            SingleScheme,
+            Monaco
+        },
+
+        props: {
+            params: Object,
+            variableList: Array,
+            functionList: Array,
+            apiList: Array
+        },
+
+        setup (props, { emit }) {
+            const tabs = [
+                { name: 'edit', label: 'body' },
+                { name: 'preview', label: window.i18n.t('预览') }
+            ]
+            const currentInstance = getCurrentInstance()
+            const activeTab = ref('edit')
+            const renderBodyParam = ref({})
+            const bodyString = computed(() => JSON.stringify(parseScheme2Value(renderBodyParam.value), null, 4))
+
+            const handleUpdate = (param) => {
+                renderBodyParam.value = param
+                emit('change', renderBodyParam.value)
+            }
+
+            const validate = () => {
+                return currentInstance
+                    .proxy
+                    .$refs
+                    .singleSchemeRef
+                    .validate()
+                    .then(() => renderBodyParam.value)
+            }
+
+            watch(
+                () => props.params,
+                () => {
+                    renderBodyParam.value = props.params
+                },
+                {
+                    immediate: true
+                }
+            )
+            return {
+                tabs,
+                activeTab,
+                renderBodyParam,
+                bodyString,
+                handleUpdate,
+                validate
+            }
+        }
+    })
+
+</script>

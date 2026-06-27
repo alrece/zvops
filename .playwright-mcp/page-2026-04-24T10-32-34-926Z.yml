@@ -1,0 +1,125 @@
+- complementary [ref=e4]:
+  - generic [ref=e5]:
+    - img [ref=e7]
+    - generic [ref=e9]: ZVOPS
+  - menubar [ref=e10]:
+    - menuitem "运维操作" [ref=e11]:
+      - generic [ref=e12] [cursor=pointer]:
+        - img [ref=e14]
+        - generic [ref=e16]: 运维操作
+        - img [ref=e18]
+    - menuitem "业务管理" [ref=e20]:
+      - generic [ref=e21] [cursor=pointer]:
+        - img [ref=e23]
+        - generic [ref=e25]: 业务管理
+        - img [ref=e27]
+    - menuitem "系统管理" [expanded] [ref=e29]:
+      - generic [ref=e30] [cursor=pointer]:
+        - img [ref=e32]
+        - generic [ref=e34]: 系统管理
+        - img [ref=e36]
+      - menu [ref=e38]:
+        - menuitem "用户管理" [ref=e39] [cursor=pointer]:
+          - img [ref=e41]
+          - generic [ref=e43]: 用户管理
+        - menuitem "角色管理" [ref=e44] [cursor=pointer]:
+          - generic [ref=e46]: 角色管理
+        - menuitem "菜单管理 更多 日志管理 Breadcrumb 3 A Admin" [ref=e47] [cursor=pointer]:
+          - list [ref=e49]:
+            - text: 菜单管理
+            - menuitem "更多" [ref=e50]:
+              - generic [ref=e51]:
+                - img [ref=e53]
+                - generic [ref=e55]: 更多
+                - img [ref=e57]
+            - menuitem "日志管理" [ref=e59]:
+              - generic [ref=e60]:
+                - img [ref=e62]
+                - generic [ref=e65]: 日志管理
+                - img [ref=e67]
+            - generic [ref=e69]:
+              - generic [ref=e70]:
+                - generic [ref=e71]:
+                  - img [ref=e73]
+                  - navigation "Breadcrumb" [ref=e75]:
+                    - generic [ref=e76]:
+                      - link "首页" [ref=e77]
+                      - text: /
+                    - generic [ref=e78]:
+                      - link "系统管理" [ref=e79]
+                      - text: /
+                    - generic [ref=e80]:
+                      - link "用户管理" [ref=e81]
+                      - text: /
+                    - link "新增用户" [ref=e83]
+                - generic [ref=e84]:
+                  - generic [ref=e86]:
+                    - img [ref=e88]
+                    - superscript [ref=e92]: "3"
+                  - button "A Admin" [ref=e94]:
+                    - generic [ref=e95]: A
+                    - generic [ref=e96]: Admin
+              - main [ref=e98]:
+                - generic [ref=e100]:
+                  - generic [ref=e103]:
+                    - button "Back Back" [ref=e104]:
+                      - generic "Back" [ref=e105]:
+                        - img [ref=e107]
+                      - generic [ref=e110]: Back
+                    - separator [ref=e111]
+                    - generic [ref=e112]: 新增用户
+                  - generic [ref=e113]:
+                    - generic [ref=e114]:
+                      - generic [ref=e116]:
+                        - generic [ref=e117]: "* 用户名"
+                        - generic [ref=e120]:
+                          - textbox "* 用户名":
+                            - /placeholder: 请输入用户名
+                      - generic [ref=e122]:
+                        - generic [ref=e123]: "* 昵称"
+                        - generic [ref=e126]:
+                          - textbox "* 昵称":
+                            - /placeholder: 请输入昵称
+                    - generic [ref=e127]:
+                      - generic [ref=e129]:
+                        - generic [ref=e130]: 归属部门
+                        - generic [ref=e133]:
+                          - generic:
+                            - combobox "归属部门" [ref=e135]
+                            - generic: 请选择
+                          - img [ref=e138]
+                      - generic [ref=e141]:
+                        - generic [ref=e142]: 手机号
+                        - generic [ref=e145]:
+                          - textbox "手机号":
+                            - /placeholder: 请输入手机号
+                    - generic [ref=e146]:
+                      - generic [ref=e148]:
+                        - generic [ref=e149]: 邮箱
+                        - generic [ref=e152]:
+                          - textbox "邮箱":
+                            - /placeholder: 请输入邮箱
+                      - generic [ref=e154]:
+                        - generic [ref=e155]: 角色
+                        - generic [ref=e158]:
+                          - generic:
+                            - combobox "角色" [ref=e160]
+                            - generic: 请选择
+                          - img [ref=e163]
+                    - generic [ref=e165]:
+                      - generic [ref=e166]: 状态
+                      - radiogroup "状态" [ref=e168]:
+                        - generic [ref=e169]:
+                          - radio "正常" [checked] [ref=e171]
+                          - generic [ref=e173]: 正常
+                        - generic [ref=e174]:
+                          - radio "停用" [ref=e176]
+                          - generic [ref=e178]: 停用
+                    - generic [ref=e179]:
+                      - generic [ref=e180]: 备注
+                      - textbox "备注" [ref=e183]
+                    - generic [ref=e185]:
+                      - button "提交" [ref=e186]:
+                        - generic [ref=e187]: 提交
+                      - button "取消" [ref=e188]:
+                        - generic [ref=e189]: 取消

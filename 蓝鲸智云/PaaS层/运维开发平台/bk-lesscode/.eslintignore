@@ -1,0 +1,6 @@
+lib/server/model/migrations/
+lib/client/src/bk-icon/
+lib/client/src/components/render-nocode/common/
+lib/client/src/components/flow/flow-canvas/*.js
+lib/client/common.html
+lib/client/require-monaco.html

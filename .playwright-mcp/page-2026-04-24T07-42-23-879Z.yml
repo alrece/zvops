@@ -1,0 +1,271 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]: ZVOPS
+    - menubar [ref=e6]:
+      - menuitem "Operations" [expanded] [ref=e7]:
+        - generic [ref=e8] [cursor=pointer]:
+          - generic [ref=e9]: Operations
+          - img [ref=e11]
+        - menu [ref=e13]:
+          - menuitem "01 CMDB" [ref=e14] [cursor=pointer]
+          - menuitem "02 MONITOR" [ref=e15] [cursor=pointer]
+          - menuitem "03 JOBS" [ref=e16] [cursor=pointer]
+      - menuitem "Management" [ref=e17]:
+        - generic [ref=e18] [cursor=pointer]:
+          - generic [ref=e19]: Management
+          - img [ref=e21]
+      - menuitem "System" [ref=e23]:
+        - generic [ref=e24] [cursor=pointer]:
+          - generic [ref=e25]: System
+          - img [ref=e27]
+      - menuitem "Logs" [ref=e29]:
+        - generic [ref=e30] [cursor=pointer]:
+          - generic [ref=e31]: Logs
+          - img [ref=e33]
+  - generic [ref=e35]:
+    - generic [ref=e36]:
+      - navigation "Breadcrumb" [ref=e38]:
+        - generic [ref=e39]:
+          - link "首页" [ref=e40]
+          - text: /
+        - generic [ref=e41]:
+          - link "CMDB" [ref=e42]
+          - text: /
+        - link "生命周期管理" [ref=e44]
+      - generic [ref=e45]:
+        - generic [ref=e46]: ADMIN
+        - generic [ref=e47]: A
+    - main [ref=e48]:
+      - generic [ref=e50]:
+        - generic [ref=e51]:
+          - generic [ref=e52]:
+            - textbox "资产编号/名称" [ref=e55]
+            - generic [ref=e57] [cursor=pointer]:
+              - generic:
+                - combobox [ref=e59]
+                - generic [ref=e60]: 状态
+              - img [ref=e63]
+            - button "搜索" [ref=e65] [cursor=pointer]:
+              - generic [ref=e66]: 搜索
+          - button "批量变更状态" [ref=e67] [cursor=pointer]:
+            - generic [ref=e68]: 批量变更状态
+        - generic [ref=e70]:
+          - table [ref=e72]:
+            - rowgroup [ref=e81]:
+              - row "Select all rows 资产编号 名称 类型 当前状态 生命周期 操作" [ref=e82]:
+                - columnheader "Select all rows" [ref=e83]:
+                  - generic "Select all rows" [ref=e85] [cursor=pointer]:
+                    - generic [ref=e86]:
+                      - checkbox "Select all rows"
+                - columnheader "资产编号" [ref=e88]:
+                  - generic [ref=e89]: 资产编号
+                - columnheader "名称" [ref=e90]:
+                  - generic [ref=e91]: 名称
+                - columnheader "类型" [ref=e92]:
+                  - generic [ref=e93]: 类型
+                - columnheader "当前状态" [ref=e94]:
+                  - generic [ref=e95]: 当前状态
+                - columnheader "生命周期" [ref=e96]:
+                  - generic [ref=e97]: 生命周期
+                - columnheader "操作" [ref=e98]:
+                  - generic [ref=e99]: 操作
+          - table [ref=e104]:
+            - rowgroup [ref=e113]:
+              - row "Select this row PS-2026-0001 web-prod-01 物理服务器 运行中 入库 分配 上架 4 运行 5 退役 变更状态 详情" [ref=e114]:
+                - cell "Select this row" [ref=e115]:
+                  - generic "Select this row" [ref=e117] [cursor=pointer]:
+                    - generic [ref=e118]:
+                      - checkbox "Select this row"
+                - cell "PS-2026-0001" [ref=e120]:
+                  - generic [ref=e121]: PS-2026-0001
+                - cell "web-prod-01" [ref=e122]:
+                  - generic [ref=e123]: web-prod-01
+                - cell "物理服务器" [ref=e124]:
+                  - generic [ref=e125]: 物理服务器
+                - cell "运行中" [ref=e126]:
+                  - generic [ref=e129]: 运行中
+                - cell "入库 分配 上架 4 运行 5 退役" [ref=e130]:
+                  - generic [ref=e132]:
+                    - generic [ref=e133]:
+                      - img [ref=e139]
+                      - generic [ref=e142]: 入库
+                    - generic [ref=e143]:
+                      - img [ref=e149]
+                      - generic [ref=e152]: 分配
+                    - generic [ref=e153]:
+                      - img [ref=e159]
+                      - generic [ref=e162]: 上架
+                    - generic [ref=e163]:
+                      - generic [ref=e168]: "4"
+                      - generic [ref=e170]: 运行
+                    - generic [ref=e171]:
+                      - generic [ref=e174]: "5"
+                      - generic [ref=e176]: 退役
+                - cell "变更状态 详情" [ref=e177]:
+                  - generic [ref=e178]:
+                    - button "变更状态" [ref=e179] [cursor=pointer]:
+                      - generic [ref=e180]: 变更状态
+                    - button "详情" [ref=e181] [cursor=pointer]:
+                      - generic [ref=e182]: 详情
+              - row "Select this row PS-2026-0008 backup-srv 物理服务器 待分配 入库 2 分配 3 上架 4 运行 5 退役 变更状态 详情" [ref=e183]:
+                - cell "Select this row" [ref=e184]:
+                  - generic "Select this row" [ref=e186] [cursor=pointer]:
+                    - generic [ref=e187]:
+                      - checkbox "Select this row"
+                - cell "PS-2026-0008" [ref=e189]:
+                  - generic [ref=e190]: PS-2026-0008
+                - cell "backup-srv" [ref=e191]:
+                  - generic [ref=e192]: backup-srv
+                - cell "物理服务器" [ref=e193]:
+                  - generic [ref=e194]: 物理服务器
+                - cell "待分配" [ref=e195]:
+                  - generic [ref=e198]: 待分配
+                - cell "入库 2 分配 3 上架 4 运行 5 退役" [ref=e199]:
+                  - generic [ref=e201]:
+                    - generic [ref=e202]:
+                      - img [ref=e208]
+                      - generic [ref=e211]: 入库
+                    - generic [ref=e212]:
+                      - generic [ref=e217]: "2"
+                      - generic [ref=e219]: 分配
+                    - generic [ref=e220]:
+                      - generic [ref=e225]: "3"
+                      - generic [ref=e227]: 上架
+                    - generic [ref=e228]:
+                      - generic [ref=e233]: "4"
+                      - generic [ref=e235]: 运行
+                    - generic [ref=e236]:
+                      - generic [ref=e239]: "5"
+                      - generic [ref=e241]: 退役
+                - cell "变更状态 详情" [ref=e242]:
+                  - generic [ref=e243]:
+                    - button "变更状态" [ref=e244] [cursor=pointer]:
+                      - generic [ref=e245]: 变更状态
+                    - button "详情" [ref=e246] [cursor=pointer]:
+                      - generic [ref=e247]: 详情
+              - row "Select this row PS-2026-0009 old-web-03 物理服务器 待退役 入库 分配 上架 运行 5 退役 变更状态 详情" [ref=e248]:
+                - cell "Select this row" [ref=e249]:
+                  - generic "Select this row" [ref=e251] [cursor=pointer]:
+                    - generic [ref=e252]:
+                      - checkbox "Select this row"
+                - cell "PS-2026-0009" [ref=e254]:
+                  - generic [ref=e255]: PS-2026-0009
+                - cell "old-web-03" [ref=e256]:
+                  - generic [ref=e257]: old-web-03
+                - cell "物理服务器" [ref=e258]:
+                  - generic [ref=e259]: 物理服务器
+                - cell "待退役" [ref=e260]:
+                  - generic [ref=e263]: 待退役
+                - cell "入库 分配 上架 运行 5 退役" [ref=e264]:
+                  - generic [ref=e266]:
+                    - generic [ref=e267]:
+                      - img [ref=e273]
+                      - generic [ref=e276]: 入库
+                    - generic [ref=e277]:
+                      - img [ref=e283]
+                      - generic [ref=e286]: 分配
+                    - generic [ref=e287]:
+                      - img [ref=e293]
+                      - generic [ref=e296]: 上架
+                    - generic [ref=e297]:
+                      - img [ref=e303]
+                      - generic [ref=e306]: 运行
+                    - generic [ref=e307]:
+                      - generic [ref=e310]: "5"
+                      - generic [ref=e312]: 退役
+                - cell "变更状态 详情" [ref=e313]:
+                  - generic [ref=e314]:
+                    - button "变更状态" [ref=e315] [cursor=pointer]:
+                      - generic [ref=e316]: 变更状态
+                    - button "详情" [ref=e317] [cursor=pointer]:
+                      - generic [ref=e318]: 详情
+              - row "Select this row NW-2026-0007 fw-border 网络设备 维修中 入库 分配 3 上架 4 运行 5 退役 变更状态 详情" [ref=e319]:
+                - cell "Select this row" [ref=e320]:
+                  - generic "Select this row" [ref=e322] [cursor=pointer]:
+                    - generic [ref=e323]:
+                      - checkbox "Select this row"
+                - cell "NW-2026-0007" [ref=e325]:
+                  - generic [ref=e326]: NW-2026-0007
+                - cell "fw-border" [ref=e327]:
+                  - generic [ref=e328]: fw-border
+                - cell "网络设备" [ref=e329]:
+                  - generic [ref=e330]: 网络设备
+                - cell "维修中" [ref=e331]:
+                  - generic [ref=e334]: 维修中
+                - cell "入库 分配 3 上架 4 运行 5 退役" [ref=e335]:
+                  - generic [ref=e337]:
+                    - generic [ref=e338]:
+                      - img [ref=e344]
+                      - generic [ref=e347]: 入库
+                    - generic [ref=e348]:
+                      - img [ref=e354]
+                      - generic [ref=e357]: 分配
+                    - generic [ref=e358]:
+                      - generic [ref=e363]: "3"
+                      - generic [ref=e365]: 上架
+                    - generic [ref=e366]:
+                      - generic [ref=e371]: "4"
+                      - generic [ref=e373]: 运行
+                    - generic [ref=e374]:
+                      - generic [ref=e377]: "5"
+                      - generic [ref=e379]: 退役
+                - cell "变更状态 详情" [ref=e380]:
+                  - generic [ref=e381]:
+                    - button "变更状态" [ref=e382] [cursor=pointer]:
+                      - generic [ref=e383]: 变更状态
+                    - button "详情" [ref=e384] [cursor=pointer]:
+                      - generic [ref=e385]: 详情
+              - row "Select this row VS-2026-0010 dev-sandbox 虚拟服务器 仓库暂存 1 入库 2 分配 3 上架 4 运行 5 退役 变更状态 详情" [ref=e386]:
+                - cell "Select this row" [ref=e387]:
+                  - generic "Select this row" [ref=e389] [cursor=pointer]:
+                    - generic [ref=e390]:
+                      - checkbox "Select this row"
+                - cell "VS-2026-0010" [ref=e392]:
+                  - generic [ref=e393]: VS-2026-0010
+                - cell "dev-sandbox" [ref=e394]:
+                  - generic [ref=e395]: dev-sandbox
+                - cell "虚拟服务器" [ref=e396]:
+                  - generic [ref=e397]: 虚拟服务器
+                - cell "仓库暂存" [ref=e398]:
+                  - generic [ref=e401]: 仓库暂存
+                - cell "1 入库 2 分配 3 上架 4 运行 5 退役" [ref=e402]:
+                  - generic [ref=e404]:
+                    - generic [ref=e405]:
+                      - generic [ref=e409]: "1"
+                      - generic [ref=e411]: 入库
+                    - generic [ref=e412]:
+                      - generic [ref=e416]: "2"
+                      - generic [ref=e418]: 分配
+                    - generic [ref=e419]:
+                      - generic [ref=e423]: "3"
+                      - generic [ref=e425]: 上架
+                    - generic [ref=e426]:
+                      - generic [ref=e430]: "4"
+                      - generic [ref=e432]: 运行
+                    - generic [ref=e433]:
+                      - generic [ref=e436]: "5"
+                      - generic [ref=e438]: 退役
+                - cell "变更状态 详情" [ref=e439]:
+                  - generic [ref=e440]:
+                    - button "变更状态" [ref=e441] [cursor=pointer]:
+                      - generic [ref=e442]: 变更状态
+                    - button "详情" [ref=e443] [cursor=pointer]:
+                      - generic [ref=e444]: 详情
+        - generic [ref=e447]:
+          - generic [ref=e448]: Total 156
+          - button "Go to previous page" [disabled] [ref=e449]:
+            - generic:
+              - img
+          - list [ref=e450]:
+            - listitem "page 1" [ref=e451]: "1"
+            - listitem "page 2" [ref=e452] [cursor=pointer]: "2"
+            - listitem "page 3" [ref=e453] [cursor=pointer]: "3"
+            - listitem "page 4" [ref=e454] [cursor=pointer]: "4"
+            - listitem "page 5" [ref=e455] [cursor=pointer]: "5"
+            - listitem "page 6" [ref=e456] [cursor=pointer]: "6"
+            - listitem "Next 5 pages" [ref=e457] [cursor=pointer]:
+              - img
+            - listitem "page 16" [ref=e458] [cursor=pointer]: "16"
+          - button "Go to next page" [ref=e459] [cursor=pointer]:
+            - generic:
+              - img

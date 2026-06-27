@@ -1,0 +1,144 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e6]: ZVOPS
+    - generic [ref=e7]:
+      - generic [ref=e8] [cursor=pointer]: 运维操作 ▾
+      - generic [ref=e9]:
+        - generic [ref=e10]:
+          - generic [ref=e11] [cursor=pointer]: 01 配置管理 ▾
+          - generic [ref=e12]:
+            - generic [ref=e13] [cursor=pointer]: 仪表盘
+            - generic [ref=e14] [cursor=pointer]: 资产管理
+            - generic [ref=e15] [cursor=pointer]: 位置管理
+            - generic [ref=e16] [cursor=pointer]: 生命周期
+            - generic [ref=e17] [cursor=pointer]: 自动发现
+            - generic [ref=e18] [cursor=pointer]: 数据导入
+        - generic [ref=e19] [cursor=pointer]: 02 监控中心
+        - generic [ref=e20] [cursor=pointer]: 03 作业管理
+    - generic [ref=e21]:
+      - generic [ref=e22] [cursor=pointer]: 业务管理 ▾
+      - generic:
+        - generic [ref=e23] [cursor=pointer]: 04 工作流
+        - generic [ref=e24] [cursor=pointer]: 05 标准运维
+        - generic [ref=e25] [cursor=pointer]: 06 IT服务
+        - generic [ref=e26] [cursor=pointer]: 07 审计中心
+    - generic [ref=e27]:
+      - generic [ref=e28] [cursor=pointer]: 系统管理 ▾
+      - generic:
+        - generic [ref=e29] [cursor=pointer]: 用户管理
+        - generic [ref=e30] [cursor=pointer]: 角色管理
+        - generic [ref=e31] [cursor=pointer]: 菜单管理
+        - generic [ref=e32] [cursor=pointer]: 部门管理
+        - generic [ref=e33] [cursor=pointer]: 系统配置
+        - generic [ref=e34] [cursor=pointer]: 字典管理
+    - generic [ref=e35]:
+      - generic [ref=e36] [cursor=pointer]: 日志管理 ▾
+      - generic:
+        - generic [ref=e37] [cursor=pointer]: 操作日志
+        - generic [ref=e38] [cursor=pointer]: 登录日志
+  - generic [ref=e39]:
+    - banner [ref=e40]:
+      - generic [ref=e41]:
+        - img [ref=e43] [cursor=pointer]
+        - navigation "Breadcrumb" [ref=e45]:
+          - generic [ref=e46]:
+            - link "首页" [ref=e47]
+            - text: /
+          - generic [ref=e48]:
+            - link "配置管理" [ref=e49]
+            - text: /
+          - link "数据导入" [ref=e51]
+      - generic [ref=e52]:
+        - generic [ref=e54]:
+          - img [ref=e56] [cursor=pointer]
+          - superscript [ref=e60]: "3"
+        - button "A Admin" [ref=e62] [cursor=pointer]:
+          - generic [ref=e63]: A
+          - generic [ref=e64]: Admin
+    - main [ref=e66]:
+      - generic [ref=e67]:
+        - generic [ref=e68]: 批量导入资产
+        - generic [ref=e69]:
+          - generic [ref=e70]:
+            - generic [ref=e71]:
+              - img [ref=e77]
+              - generic [ref=e80]: 上传文件
+            - generic [ref=e81]:
+              - generic [ref=e86]: "2"
+              - generic [ref=e88]: 数据校验
+            - generic [ref=e89]:
+              - generic [ref=e94]: "3"
+              - generic [ref=e96]: 预览确认
+            - generic [ref=e97]:
+              - generic [ref=e100]: "4"
+              - generic [ref=e102]: 导入执行
+          - generic [ref=e103]:
+            - alert [ref=e104]:
+              - img [ref=e106]
+              - generic [ref=e108]:
+                - generic [ref=e109]: 校验完成
+                - paragraph [ref=e110]: 共 50 条数据，全部通过校验
+            - generic [ref=e112]:
+              - table [ref=e114]:
+                - rowgroup [ref=e120]:
+                  - row "资产编号 名称 类型 校验结果" [ref=e121]:
+                    - columnheader "资产编号" [ref=e122]:
+                      - generic [ref=e123]: 资产编号
+                    - columnheader "名称" [ref=e124]:
+                      - generic [ref=e125]: 名称
+                    - columnheader "类型" [ref=e126]:
+                      - generic [ref=e127]: 类型
+                    - columnheader "校验结果" [ref=e128]:
+                      - generic [ref=e129]: 校验结果
+              - table [ref=e134]:
+                - rowgroup [ref=e140]:
+                  - row "PS-2026-0101 web-prod-11 物理服务器 通过" [ref=e141]:
+                    - cell "PS-2026-0101" [ref=e142]:
+                      - generic [ref=e143]: PS-2026-0101
+                    - cell "web-prod-11" [ref=e144]:
+                      - generic [ref=e145]: web-prod-11
+                    - cell "物理服务器" [ref=e146]:
+                      - generic [ref=e147]: 物理服务器
+                    - cell "通过" [ref=e148]:
+                      - generic [ref=e151]: 通过
+                  - row "PS-2026-0102 web-prod-12 物理服务器 通过" [ref=e152]:
+                    - cell "PS-2026-0102" [ref=e153]:
+                      - generic [ref=e154]: PS-2026-0102
+                    - cell "web-prod-12" [ref=e155]:
+                      - generic [ref=e156]: web-prod-12
+                    - cell "物理服务器" [ref=e157]:
+                      - generic [ref=e158]: 物理服务器
+                    - cell "通过" [ref=e159]:
+                      - generic [ref=e162]: 通过
+                  - row "VS-2026-0103 app-prod-01 虚拟服务器 通过" [ref=e163]:
+                    - cell "VS-2026-0103" [ref=e164]:
+                      - generic [ref=e165]: VS-2026-0103
+                    - cell "app-prod-01" [ref=e166]:
+                      - generic [ref=e167]: app-prod-01
+                    - cell "虚拟服务器" [ref=e168]:
+                      - generic [ref=e169]: 虚拟服务器
+                    - cell "通过" [ref=e170]:
+                      - generic [ref=e173]: 通过
+                  - row "NW-2026-0104 dist-switch-01 网络设备 通过" [ref=e174]:
+                    - cell "NW-2026-0104" [ref=e175]:
+                      - generic [ref=e176]: NW-2026-0104
+                    - cell "dist-switch-01" [ref=e177]:
+                      - generic [ref=e178]: dist-switch-01
+                    - cell "网络设备" [ref=e179]:
+                      - generic [ref=e180]: 网络设备
+                    - cell "通过" [ref=e181]:
+                      - generic [ref=e184]: 通过
+                  - row "ST-2026-0105 nas-backup-01 存储设备 通过" [ref=e185]:
+                    - cell "ST-2026-0105" [ref=e186]:
+                      - generic [ref=e187]: ST-2026-0105
+                    - cell "nas-backup-01" [ref=e188]:
+                      - generic [ref=e189]: nas-backup-01
+                    - cell "存储设备" [ref=e190]:
+                      - generic [ref=e191]: 存储设备
+                    - cell "通过" [ref=e192]:
+                      - generic [ref=e195]: 通过
+            - generic [ref=e197]:
+              - button "上一步" [ref=e198] [cursor=pointer]:
+                - generic [ref=e199]: 上一步
+              - button "下一步" [ref=e200] [cursor=pointer]:
+                - generic [ref=e201]: 下一步

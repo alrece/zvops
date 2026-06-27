@@ -1,0 +1,226 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]: ZVOPS
+    - menubar [ref=e6]:
+      - menuitem "Operations" [expanded] [ref=e7]:
+        - generic [ref=e8] [cursor=pointer]:
+          - generic [ref=e9]: Operations
+          - img [ref=e11]
+        - menu [ref=e13]:
+          - menuitem "01 CMDB" [ref=e14] [cursor=pointer]
+          - menuitem "02 MONITOR" [ref=e15] [cursor=pointer]
+          - menuitem "03 JOBS" [ref=e16] [cursor=pointer]
+      - menuitem "Management" [ref=e17]:
+        - generic [ref=e18] [cursor=pointer]:
+          - generic [ref=e19]: Management
+          - img [ref=e21]
+      - menuitem "System" [ref=e23]:
+        - generic [ref=e24] [cursor=pointer]:
+          - generic [ref=e25]: System
+          - img [ref=e27]
+      - menuitem "Logs" [ref=e29]:
+        - generic [ref=e30] [cursor=pointer]:
+          - generic [ref=e31]: Logs
+          - img [ref=e33]
+  - generic [ref=e35]:
+    - generic [ref=e36]:
+      - navigation "Breadcrumb" [ref=e38]:
+        - generic [ref=e39]:
+          - link "首页" [ref=e40]
+          - text: /
+        - generic [ref=e41]:
+          - link "CMDB" [ref=e42]
+          - text: /
+        - link "自动发现" [ref=e44]
+      - generic [ref=e45]:
+        - generic [ref=e46]: ADMIN
+        - generic [ref=e47]: A
+    - main [ref=e48]:
+      - generic [ref=e49]:
+        - generic [ref=e51]:
+          - generic [ref=e52]: 发现任务
+          - button "新建任务" [ref=e53] [cursor=pointer]:
+            - generic [ref=e54]: 新建任务
+        - generic [ref=e57]:
+          - table [ref=e59]:
+            - rowgroup [ref=e69]:
+              - row "任务ID 任务名称 协议 目标网段 状态 发现设备 上次执行 操作" [ref=e70]:
+                - columnheader "任务ID" [ref=e71]:
+                  - generic [ref=e72]: 任务ID
+                - columnheader "任务名称" [ref=e73]:
+                  - generic [ref=e74]: 任务名称
+                - columnheader "协议" [ref=e75]:
+                  - generic [ref=e76]: 协议
+                - columnheader "目标网段" [ref=e77]:
+                  - generic [ref=e78]: 目标网段
+                - columnheader "状态" [ref=e79]:
+                  - generic [ref=e80]: 状态
+                - columnheader "发现设备" [ref=e81]:
+                  - generic [ref=e82]: 发现设备
+                - columnheader "上次执行" [ref=e83]:
+                  - generic [ref=e84]: 上次执行
+                - columnheader "操作" [ref=e85]:
+                  - generic [ref=e86]: 操作
+          - table [ref=e91]:
+            - rowgroup [ref=e101]:
+              - row "1 核心交换机发现 SNMP 10.0.0.0/24 已完成 12 2026-04-24 08:20 执行 编辑 查看结果 删除" [ref=e102]:
+                - cell "1" [ref=e103]:
+                  - generic [ref=e104]: "1"
+                - cell "核心交换机发现" [ref=e105]:
+                  - generic [ref=e106]: 核心交换机发现
+                - cell "SNMP" [ref=e107]:
+                  - generic [ref=e108]: SNMP
+                - cell "10.0.0.0/24" [ref=e109]:
+                  - generic [ref=e110]: 10.0.0.0/24
+                - cell "已完成" [ref=e111]:
+                  - generic [ref=e114]: 已完成
+                - cell "12" [ref=e115]:
+                  - generic [ref=e116]: "12"
+                - cell "2026-04-24 08:20" [ref=e117]:
+                  - generic [ref=e118]: 2026-04-24 08:20
+                - cell "执行 编辑 查看结果 删除" [ref=e119]:
+                  - generic [ref=e120]:
+                    - button "执行" [ref=e121] [cursor=pointer]:
+                      - generic [ref=e122]: 执行
+                    - button "编辑" [ref=e123] [cursor=pointer]:
+                      - generic [ref=e124]: 编辑
+                    - button "查看结果" [ref=e125] [cursor=pointer]:
+                      - generic [ref=e126]: 查看结果
+                    - button "删除" [ref=e127] [cursor=pointer]:
+                      - generic [ref=e128]: 删除
+              - row "2 服务器网段扫描 ICMP 10.0.1.0/24 运行中 8 2026-04-24 09:00 执行 编辑 查看结果 删除" [ref=e129]:
+                - cell "2" [ref=e130]:
+                  - generic [ref=e131]: "2"
+                - cell "服务器网段扫描" [ref=e132]:
+                  - generic [ref=e133]: 服务器网段扫描
+                - cell "ICMP" [ref=e134]:
+                  - generic [ref=e135]: ICMP
+                - cell "10.0.1.0/24" [ref=e136]:
+                  - generic [ref=e137]: 10.0.1.0/24
+                - cell "运行中" [ref=e138]:
+                  - generic [ref=e141]: 运行中
+                - cell "8" [ref=e142]:
+                  - generic [ref=e143]: "8"
+                - cell "2026-04-24 09:00" [ref=e144]:
+                  - generic [ref=e145]: 2026-04-24 09:00
+                - cell "执行 编辑 查看结果 删除" [ref=e146]:
+                  - generic [ref=e147]:
+                    - button "执行" [ref=e148] [cursor=pointer]:
+                      - generic [ref=e149]: 执行
+                    - button "编辑" [ref=e150] [cursor=pointer]:
+                      - generic [ref=e151]: 编辑
+                    - button "查看结果" [ref=e152] [cursor=pointer]:
+                      - generic [ref=e153]: 查看结果
+                    - button "删除" [ref=e154] [cursor=pointer]:
+                      - generic [ref=e155]: 删除
+              - row "3 存储设备发现 SNMP 10.0.1.0/28 待执行 0 — 执行 编辑 查看结果 删除" [ref=e156]:
+                - cell "3" [ref=e157]:
+                  - generic [ref=e158]: "3"
+                - cell "存储设备发现" [ref=e159]:
+                  - generic [ref=e160]: 存储设备发现
+                - cell "SNMP" [ref=e161]:
+                  - generic [ref=e162]: SNMP
+                - cell "10.0.1.0/28" [ref=e163]:
+                  - generic [ref=e164]: 10.0.1.0/28
+                - cell "待执行" [ref=e165]:
+                  - generic [ref=e168]: 待执行
+                - cell "0" [ref=e169]:
+                  - generic [ref=e170]: "0"
+                - cell "—" [ref=e171]:
+                  - generic [ref=e172]: —
+                - cell "执行 编辑 查看结果 删除" [ref=e173]:
+                  - generic [ref=e174]:
+                    - button "执行" [ref=e175] [cursor=pointer]:
+                      - generic [ref=e176]: 执行
+                    - button "编辑" [ref=e177] [cursor=pointer]:
+                      - generic [ref=e178]: 编辑
+                    - button "查看结果" [ref=e179] [cursor=pointer]:
+                      - generic [ref=e180]: 查看结果
+                    - button "删除" [ref=e181] [cursor=pointer]:
+                      - generic [ref=e182]: 删除
+      - generic [ref=e184]:
+        - generic [ref=e185]: 最近发现结果
+        - generic [ref=e188]:
+          - table [ref=e190]:
+            - rowgroup [ref=e199]:
+              - row "IP地址 设备类型 厂商 主机名 系统描述 状态 操作" [ref=e200]:
+                - columnheader "IP地址" [ref=e201]:
+                  - generic [ref=e202]: IP地址
+                - columnheader "设备类型" [ref=e203]:
+                  - generic [ref=e204]: 设备类型
+                - columnheader "厂商" [ref=e205]:
+                  - generic [ref=e206]: 厂商
+                - columnheader "主机名" [ref=e207]:
+                  - generic [ref=e208]: 主机名
+                - columnheader "系统描述" [ref=e209]:
+                  - generic [ref=e210]: 系统描述
+                - columnheader "状态" [ref=e211]:
+                  - generic [ref=e212]: 状态
+                - columnheader "操作" [ref=e213]:
+                  - generic [ref=e214]: 操作
+          - table [ref=e219]:
+            - rowgroup [ref=e228]:
+              - row "10.0.0.1 交换机 华为 core-switch-01 Huawei S12700 V800R021 已导入 导入" [ref=e229]:
+                - cell "10.0.0.1" [ref=e230]:
+                  - generic [ref=e231]: 10.0.0.1
+                - cell "交换机" [ref=e232]:
+                  - generic [ref=e233]: 交换机
+                - cell "华为" [ref=e234]:
+                  - generic [ref=e235]: 华为
+                - cell "core-switch-01" [ref=e236]:
+                  - generic [ref=e237]: core-switch-01
+                - cell "Huawei S12700 V800R021" [ref=e238]:
+                  - generic [ref=e239]: Huawei S12700 V800R021
+                - cell "已导入" [ref=e240]:
+                  - generic [ref=e243]: 已导入
+                - cell "导入" [ref=e244]:
+                  - button "导入" [ref=e246] [cursor=pointer]:
+                    - generic [ref=e247]: 导入
+              - row "10.0.0.2 交换机 华为 core-switch-02 Huawei S12700 V800R021 已导入 导入" [ref=e248]:
+                - cell "10.0.0.2" [ref=e249]:
+                  - generic [ref=e250]: 10.0.0.2
+                - cell "交换机" [ref=e251]:
+                  - generic [ref=e252]: 交换机
+                - cell "华为" [ref=e253]:
+                  - generic [ref=e254]: 华为
+                - cell "core-switch-02" [ref=e255]:
+                  - generic [ref=e256]: core-switch-02
+                - cell "Huawei S12700 V800R021" [ref=e257]:
+                  - generic [ref=e258]: Huawei S12700 V800R021
+                - cell "已导入" [ref=e259]:
+                  - generic [ref=e262]: 已导入
+                - cell "导入" [ref=e263]:
+                  - button "导入" [ref=e265] [cursor=pointer]:
+                    - generic [ref=e266]: 导入
+              - row "10.0.1.50 存储 Dell EMC san-primary Dell EMC Unity XT 880 待导入 导入" [ref=e267]:
+                - cell "10.0.1.50" [ref=e268]:
+                  - generic [ref=e269]: 10.0.1.50
+                - cell "存储" [ref=e270]:
+                  - generic [ref=e271]: 存储
+                - cell "Dell EMC" [ref=e272]:
+                  - generic [ref=e273]: Dell EMC
+                - cell "san-primary" [ref=e274]:
+                  - generic [ref=e275]: san-primary
+                - cell "Dell EMC Unity XT 880" [ref=e276]:
+                  - generic [ref=e277]: Dell EMC Unity XT 880
+                - cell "待导入" [ref=e278]:
+                  - generic [ref=e281]: 待导入
+                - cell "导入" [ref=e282]:
+                  - button "导入" [ref=e284] [cursor=pointer]:
+                    - generic [ref=e285]: 导入
+              - row "10.0.0.10 防火墙 Palo Alto fw-border Palo Alto PA-5250 待导入 导入" [ref=e286]:
+                - cell "10.0.0.10" [ref=e287]:
+                  - generic [ref=e288]: 10.0.0.10
+                - cell "防火墙" [ref=e289]:
+                  - generic [ref=e290]: 防火墙
+                - cell "Palo Alto" [ref=e291]:
+                  - generic [ref=e292]: Palo Alto
+                - cell "fw-border" [ref=e293]:
+                  - generic [ref=e294]: fw-border
+                - cell "Palo Alto PA-5250" [ref=e295]:
+                  - generic [ref=e296]: Palo Alto PA-5250
+                - cell "待导入" [ref=e297]:
+                  - generic [ref=e300]: 待导入
+                - cell "导入" [ref=e301]:
+                  - button "导入" [ref=e303] [cursor=pointer]:
+                    - generic [ref=e304]: 导入

@@ -1,0 +1,200 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]: ZVOPS
+    - menubar [ref=e6]:
+      - menuitem "Operations" [ref=e7]:
+        - generic [ref=e8] [cursor=pointer]:
+          - generic [ref=e9]: Operations
+          - img [ref=e11]
+      - menuitem "Management" [expanded] [ref=e13]:
+        - generic [ref=e14] [cursor=pointer]:
+          - generic [ref=e15]: Management
+          - img [ref=e17]
+        - menu [ref=e19]:
+          - menuitem "04 WORKFLOW" [ref=e20] [cursor=pointer]
+          - menuitem "05 SOPS" [ref=e21] [cursor=pointer]
+          - menuitem "06 ITSM" [ref=e22] [cursor=pointer]
+          - menuitem "07 AUDIT" [ref=e23] [cursor=pointer]
+      - menuitem "System" [ref=e24]:
+        - generic [ref=e25] [cursor=pointer]:
+          - generic [ref=e26]: System
+          - img [ref=e28]
+      - menuitem "Logs" [ref=e30]:
+        - generic [ref=e31] [cursor=pointer]:
+          - generic [ref=e32]: Logs
+          - img [ref=e34]
+  - generic [ref=e36]:
+    - generic [ref=e37]:
+      - navigation "Breadcrumb" [ref=e39]:
+        - generic [ref=e40]:
+          - link "首页" [ref=e41]
+          - text: /
+        - generic [ref=e42]:
+          - link "Management" [ref=e43]
+          - text: /
+        - link "审计日志" [ref=e45]
+      - generic [ref=e46]:
+        - generic [ref=e47]: ADMIN
+        - generic [ref=e48]: A
+    - main [ref=e49]:
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - generic [ref=e53]:
+            - textbox "操作模块" [ref=e56]
+            - textbox "操作人" [ref=e59]
+            - generic [ref=e61] [cursor=pointer]:
+              - generic:
+                - combobox [ref=e63]
+                - generic [ref=e64]: 审计类型
+              - img [ref=e67]
+            - generic [ref=e69]:
+              - img [ref=e71]
+              - combobox "开始" [ref=e73]
+              - generic [ref=e74]: "-"
+              - combobox "结束" [ref=e75]
+            - button "搜索" [ref=e76] [cursor=pointer]:
+              - generic [ref=e77]: 搜索
+          - button "导出" [ref=e79] [cursor=pointer]:
+            - generic [ref=e80]: 导出
+        - generic [ref=e82]:
+          - table [ref=e84]:
+            - rowgroup [ref=e95]:
+              - row "审计ID 时间 操作人 模块 操作 目标对象 变更前 变更后 结果" [ref=e96]:
+                - columnheader "审计ID" [ref=e97]:
+                  - generic [ref=e98]: 审计ID
+                - columnheader "时间" [ref=e99]:
+                  - generic [ref=e100]: 时间
+                - columnheader "操作人" [ref=e101]:
+                  - generic [ref=e102]: 操作人
+                - columnheader "模块" [ref=e103]:
+                  - generic [ref=e104]: 模块
+                - columnheader "操作" [ref=e105]:
+                  - generic [ref=e106]: 操作
+                - columnheader "目标对象" [ref=e107]:
+                  - generic [ref=e108]: 目标对象
+                - columnheader "变更前" [ref=e109]:
+                  - generic [ref=e110]: 变更前
+                - columnheader "变更后" [ref=e111]:
+                  - generic [ref=e112]: 变更后
+                - columnheader "结果" [ref=e113]:
+                  - generic [ref=e114]: 结果
+          - table [ref=e119]:
+            - rowgroup [ref=e130]:
+              - row "1 2026-04-24 10:32 admin 资产管理 状态变更 PS-2026-0001 仓库暂存 已上架 成功" [ref=e131]:
+                - cell "1" [ref=e132]:
+                  - generic [ref=e133]: "1"
+                - cell "2026-04-24 10:32" [ref=e134]:
+                  - generic [ref=e135]: 2026-04-24 10:32
+                - cell "admin" [ref=e136]:
+                  - generic [ref=e137]: admin
+                - cell "资产管理" [ref=e138]:
+                  - generic [ref=e139]: 资产管理
+                - cell "状态变更" [ref=e140]:
+                  - generic [ref=e141]: 状态变更
+                - cell "PS-2026-0001" [ref=e142]:
+                  - generic [ref=e143]: PS-2026-0001
+                - cell "仓库暂存" [ref=e144]:
+                  - generic [ref=e145]: 仓库暂存
+                - cell "已上架" [ref=e146]:
+                  - generic [ref=e147]: 已上架
+                - cell "成功" [ref=e148]:
+                  - generic [ref=e151]: 成功
+              - 'row "2 2026-04-24 10:15 admin 用户管理 修改 用户 zhangsan 部门: 研发 部门: 运维 成功" [ref=e152]':
+                - cell "2" [ref=e153]:
+                  - generic [ref=e154]: "2"
+                - cell "2026-04-24 10:15" [ref=e155]:
+                  - generic [ref=e156]: 2026-04-24 10:15
+                - cell "admin" [ref=e157]:
+                  - generic [ref=e158]: admin
+                - cell "用户管理" [ref=e159]:
+                  - generic [ref=e160]: 用户管理
+                - cell "修改" [ref=e161]:
+                  - generic [ref=e162]: 修改
+                - cell "用户 zhangsan" [ref=e163]:
+                  - generic [ref=e164]: 用户 zhangsan
+                - 'cell "部门: 研发" [ref=e165]':
+                  - generic [ref=e166]: "部门: 研发"
+                - 'cell "部门: 运维" [ref=e167]':
+                  - generic [ref=e168]: "部门: 运维"
+                - cell "成功" [ref=e169]:
+                  - generic [ref=e172]: 成功
+              - row "3 2026-04-24 09:00 admin 资产管理 批量导入 50 条资产 — 已入库 成功" [ref=e173]:
+                - cell "3" [ref=e174]:
+                  - generic [ref=e175]: "3"
+                - cell "2026-04-24 09:00" [ref=e176]:
+                  - generic [ref=e177]: 2026-04-24 09:00
+                - cell "admin" [ref=e178]:
+                  - generic [ref=e179]: admin
+                - cell "资产管理" [ref=e180]:
+                  - generic [ref=e181]: 资产管理
+                - cell "批量导入" [ref=e182]:
+                  - generic [ref=e183]: 批量导入
+                - cell "50 条资产" [ref=e184]:
+                  - generic [ref=e185]: 50 条资产
+                - cell "—" [ref=e186]:
+                  - generic [ref=e187]: —
+                - cell "已入库" [ref=e188]:
+                  - generic [ref=e189]: 已入库
+                - cell "成功" [ref=e190]:
+                  - generic [ref=e193]: 成功
+              - row "4 2026-04-23 16:30 admin 权限管理 角色分配 用户 wangwu 无角色 只读用户 成功" [ref=e194]:
+                - cell "4" [ref=e195]:
+                  - generic [ref=e196]: "4"
+                - cell "2026-04-23 16:30" [ref=e197]:
+                  - generic [ref=e198]: 2026-04-23 16:30
+                - cell "admin" [ref=e199]:
+                  - generic [ref=e200]: admin
+                - cell "权限管理" [ref=e201]:
+                  - generic [ref=e202]: 权限管理
+                - cell "角色分配" [ref=e203]:
+                  - generic [ref=e204]: 角色分配
+                - cell "用户 wangwu" [ref=e205]:
+                  - generic [ref=e206]: 用户 wangwu
+                - cell "无角色" [ref=e207]:
+                  - generic [ref=e208]: 无角色
+                - cell "只读用户" [ref=e209]:
+                  - generic [ref=e210]: 只读用户
+                - cell "成功" [ref=e211]:
+                  - generic [ref=e214]: 成功
+              - row "5 2026-04-23 14:00 zhangsan 配置管理 修改 sys.user.initPassword 123456 Zvops@2026 成功" [ref=e215]:
+                - cell "5" [ref=e216]:
+                  - generic [ref=e217]: "5"
+                - cell "2026-04-23 14:00" [ref=e218]:
+                  - generic [ref=e219]: 2026-04-23 14:00
+                - cell "zhangsan" [ref=e220]:
+                  - generic [ref=e221]: zhangsan
+                - cell "配置管理" [ref=e222]:
+                  - generic [ref=e223]: 配置管理
+                - cell "修改" [ref=e224]:
+                  - generic [ref=e225]: 修改
+                - cell "sys.user.initPassword" [ref=e226]:
+                  - generic [ref=e227]: sys.user.initPassword
+                - cell "123456" [ref=e228]:
+                  - generic [ref=e229]: "123456"
+                - cell "Zvops@2026" [ref=e230]:
+                  - generic [ref=e231]: Zvops@2026
+                - cell "成功" [ref=e232]:
+                  - generic [ref=e235]: 成功
+        - generic [ref=e238]:
+          - generic [ref=e239]: Total 1024
+          - generic [ref=e242] [cursor=pointer]:
+            - generic:
+              - combobox [ref=e244]
+              - generic [ref=e245]: 10/page
+            - img [ref=e248]
+          - button "Go to previous page" [disabled] [ref=e250]:
+            - generic:
+              - img
+          - list [ref=e251]:
+            - listitem "page 1" [ref=e252]: "1"
+            - listitem "page 2" [ref=e253] [cursor=pointer]: "2"
+            - listitem "page 3" [ref=e254] [cursor=pointer]: "3"
+            - listitem "page 4" [ref=e255] [cursor=pointer]: "4"
+            - listitem "page 5" [ref=e256] [cursor=pointer]: "5"
+            - listitem "page 6" [ref=e257] [cursor=pointer]: "6"
+            - listitem "Next 5 pages" [ref=e258] [cursor=pointer]:
+              - img
+            - listitem "page 103" [ref=e259] [cursor=pointer]: "103"
+          - button "Go to next page" [ref=e260] [cursor=pointer]:
+            - generic:
+              - img

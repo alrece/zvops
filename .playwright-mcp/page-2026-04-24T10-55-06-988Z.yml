@@ -1,0 +1,29 @@
+- complementary [ref=e4]:
+  - generic [ref=e5]:
+    - img [ref=e7]
+    - generic [ref=e9]: ZVOPS
+  - menubar [ref=e10]:
+    - menuitem "运维操作" [expanded] [ref=e11]:
+      - generic [ref=e12] [cursor=pointer]:
+        - img [ref=e14]
+        - generic [ref=e16]: 运维操作
+        - img [ref=e18]
+      - menu [ref=e20]:
+        - menuitem "01 配置管理" [ref=e21] [cursor=pointer]:
+          - img [ref=e23]
+          - generic [ref=e25]: 01 配置管理
+        - menuitem "02 监控中心" [ref=e26] [cursor=pointer]:
+          - generic [ref=e28]: 02 监控中心
+        - menuitem "03 作业管理" [ref=e29] [cursor=pointer]:
+          - img [ref=e31]
+          - generic [ref=e33]: 03 作业管理
+    - menuitem "业务管理" [ref=e34]:
+      - generic [ref=e35] [cursor=pointer]:
+        - img [ref=e37]
+        - generic [ref=e39]: 业务管理
+        - img [ref=e41]
+    - menuitem "系统管理" [ref=e43]:
+      - generic [ref=e44] [cursor=pointer]:
+        - img [ref=e46]
+        - generic [ref=e48]: 系统管理
+        - img [ref=e50]

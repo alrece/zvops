@@ -1,0 +1,20 @@
+name: Engine python package
+on:
+  push:
+    tags:
+      - "bamboo-engine-v*.*.*"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-20.04
+    steps:
+      - uses: actions/checkout@v2
+      - name: Build and publish to pypi
+        uses: JRubics/poetry-publish@v1.13
+        with:
+          python_version: "3.7"
+          poetry_version: "==1.2.1"
+          ignore_dev_requirements: "yes"
+          repository_name: "bamboo-engine"
+          pypi_token: ${{ secrets.ENGINE_PYPI_TOKEN }}

@@ -1,0 +1,223 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]: ZVOPS
+    - menubar [ref=e6]:
+      - menuitem "Operations" [ref=e7]:
+        - generic [ref=e8] [cursor=pointer]:
+          - generic [ref=e9]: Operations
+          - img [ref=e11]
+      - menuitem "Management" [ref=e13]:
+        - generic [ref=e14] [cursor=pointer]:
+          - generic [ref=e15]: Management
+          - img [ref=e17]
+      - menuitem "System" [expanded] [ref=e19]:
+        - generic [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: System
+          - img [ref=e23]
+        - menu [ref=e25]:
+          - menuitem "用户管理" [ref=e26] [cursor=pointer]
+          - menuitem "角色管理" [ref=e27] [cursor=pointer]
+          - menuitem "菜单管理" [ref=e28] [cursor=pointer]
+          - menuitem "更多" [expanded] [ref=e29]:
+            - generic [ref=e30] [cursor=pointer]:
+              - generic [ref=e31]: 更多
+              - img [ref=e33]
+            - menu [ref=e35]:
+              - menuitem "部门管理" [ref=e36] [cursor=pointer]
+              - menuitem "系统配置" [ref=e37] [cursor=pointer]
+              - menuitem "字典管理" [ref=e38] [cursor=pointer]
+      - menuitem "Logs" [ref=e39]:
+        - generic [ref=e40] [cursor=pointer]:
+          - generic [ref=e41]: Logs
+          - img [ref=e43]
+  - generic [ref=e45]:
+    - generic [ref=e46]:
+      - navigation "Breadcrumb" [ref=e48]:
+        - generic [ref=e49]:
+          - link "首页" [ref=e50]
+          - text: /
+        - generic [ref=e51]:
+          - link "系统管理" [ref=e52]
+          - text: /
+        - link "系统配置" [ref=e54]
+      - generic [ref=e55]:
+        - generic [ref=e56]: ADMIN
+        - generic [ref=e57]: A
+    - main [ref=e58]:
+      - generic [ref=e60]:
+        - generic [ref=e61]:
+          - generic [ref=e62]:
+            - textbox "参数名称" [ref=e65]
+            - textbox "参数键名" [ref=e68]
+            - generic [ref=e70] [cursor=pointer]:
+              - generic:
+                - combobox [ref=e72]
+                - generic [ref=e73]: 系统内置
+              - img [ref=e76]
+            - button "搜索" [ref=e78] [cursor=pointer]:
+              - generic [ref=e79]: 搜索
+            - button "重置" [ref=e80] [cursor=pointer]:
+              - generic [ref=e81]: 重置
+          - generic [ref=e82]:
+            - button "新增" [ref=e83] [cursor=pointer]:
+              - generic [ref=e84]: 新增
+            - button "导出" [ref=e85] [cursor=pointer]:
+              - generic [ref=e86]: 导出
+            - button "批量删除" [ref=e87] [cursor=pointer]:
+              - generic [ref=e88]: 批量删除
+            - button "刷新缓存" [ref=e89] [cursor=pointer]:
+              - generic [ref=e90]: 刷新缓存
+        - generic [ref=e92]:
+          - table [ref=e94]:
+            - rowgroup [ref=e104]:
+              - row "Select all rows 参数ID 参数名称 参数键名 参数键值 系统内置 备注 操作" [ref=e105]:
+                - columnheader "Select all rows" [ref=e106]:
+                  - generic "Select all rows" [ref=e108] [cursor=pointer]:
+                    - generic [ref=e109]:
+                      - checkbox "Select all rows"
+                - columnheader "参数ID" [ref=e111]:
+                  - generic [ref=e112]: 参数ID
+                - columnheader "参数名称" [ref=e113]:
+                  - generic [ref=e114]: 参数名称
+                - columnheader "参数键名" [ref=e115]:
+                  - generic [ref=e116]: 参数键名
+                - columnheader "参数键值" [ref=e117]:
+                  - generic [ref=e118]: 参数键值
+                - columnheader "系统内置" [ref=e119]:
+                  - generic [ref=e120]: 系统内置
+                - columnheader "备注" [ref=e121]:
+                  - generic [ref=e122]: 备注
+                - columnheader "操作" [ref=e123]:
+                  - generic [ref=e124]: 操作
+          - table [ref=e129]:
+            - rowgroup [ref=e139]:
+              - row "Select this row 1 主框架页-默认皮肤样式 sys.index.skinName skin-blue 是 蓝色 skin-blue、绿色 skin-green 编辑 删除" [ref=e140]:
+                - cell "Select this row" [ref=e141]:
+                  - generic "Select this row" [ref=e143] [cursor=pointer]:
+                    - generic [ref=e144]:
+                      - checkbox "Select this row"
+                - cell "1" [ref=e146]:
+                  - generic [ref=e147]: "1"
+                - cell "主框架页-默认皮肤样式" [ref=e148]:
+                  - generic [ref=e149]: 主框架页-默认皮肤样式
+                - cell "sys.index.skinName" [ref=e150]:
+                  - generic [ref=e151]: sys.index.skinName
+                - cell "skin-blue" [ref=e152]:
+                  - generic [ref=e153]: skin-blue
+                - cell "是" [ref=e154]:
+                  - generic [ref=e157]: 是
+                - cell "蓝色 skin-blue、绿色 skin-green" [ref=e158]:
+                  - generic [ref=e159]: 蓝色 skin-blue、绿色 skin-green
+                - cell "编辑 删除" [ref=e160]:
+                  - generic [ref=e161]:
+                    - button "编辑" [ref=e162] [cursor=pointer]:
+                      - generic [ref=e163]: 编辑
+                    - button "删除" [ref=e164] [cursor=pointer]:
+                      - generic [ref=e165]: 删除
+              - row "Select this row 2 用户管理-账号初始密码 sys.user.initPassword 123456 是 初始化密码 编辑 删除" [ref=e166]:
+                - cell "Select this row" [ref=e167]:
+                  - generic "Select this row" [ref=e169] [cursor=pointer]:
+                    - generic [ref=e170]:
+                      - checkbox "Select this row"
+                - cell "2" [ref=e172]:
+                  - generic [ref=e173]: "2"
+                - cell "用户管理-账号初始密码" [ref=e174]:
+                  - generic [ref=e175]: 用户管理-账号初始密码
+                - cell "sys.user.initPassword" [ref=e176]:
+                  - generic [ref=e177]: sys.user.initPassword
+                - cell "123456" [ref=e178]:
+                  - generic [ref=e179]: "123456"
+                - cell "是" [ref=e180]:
+                  - generic [ref=e183]: 是
+                - cell "初始化密码" [ref=e184]:
+                  - generic [ref=e185]: 初始化密码
+                - cell "编辑 删除" [ref=e186]:
+                  - generic [ref=e187]:
+                    - button "编辑" [ref=e188] [cursor=pointer]:
+                      - generic [ref=e189]: 编辑
+                    - button "删除" [ref=e190] [cursor=pointer]:
+                      - generic [ref=e191]: 删除
+              - row "Select this row 3 账号自助-是否开启用户注册 sys.account.registerUser false 是 是否开启注册用户功能 编辑 删除" [ref=e192]:
+                - cell "Select this row" [ref=e193]:
+                  - generic "Select this row" [ref=e195] [cursor=pointer]:
+                    - generic [ref=e196]:
+                      - checkbox "Select this row"
+                - cell "3" [ref=e198]:
+                  - generic [ref=e199]: "3"
+                - cell "账号自助-是否开启用户注册" [ref=e200]:
+                  - generic [ref=e201]: 账号自助-是否开启用户注册
+                - cell "sys.account.registerUser" [ref=e202]:
+                  - generic [ref=e203]: sys.account.registerUser
+                - cell "false" [ref=e204]:
+                  - generic [ref=e205]: "false"
+                - cell "是" [ref=e206]:
+                  - generic [ref=e209]: 是
+                - cell "是否开启注册用户功能" [ref=e210]:
+                  - generic [ref=e211]: 是否开启注册用户功能
+                - cell "编辑 删除" [ref=e212]:
+                  - generic [ref=e213]:
+                    - button "编辑" [ref=e214] [cursor=pointer]:
+                      - generic [ref=e215]: 编辑
+                    - button "删除" [ref=e216] [cursor=pointer]:
+                      - generic [ref=e217]: 删除
+              - row "Select this row 4 账号自助-验证码开关 sys.account.captchaEnabled true 是 是否开启验证码功能 编辑 删除" [ref=e218]:
+                - cell "Select this row" [ref=e219]:
+                  - generic "Select this row" [ref=e221] [cursor=pointer]:
+                    - generic [ref=e222]:
+                      - checkbox "Select this row"
+                - cell "4" [ref=e224]:
+                  - generic [ref=e225]: "4"
+                - cell "账号自助-验证码开关" [ref=e226]:
+                  - generic [ref=e227]: 账号自助-验证码开关
+                - cell "sys.account.captchaEnabled" [ref=e228]:
+                  - generic [ref=e229]: sys.account.captchaEnabled
+                - cell "true" [ref=e230]:
+                  - generic [ref=e231]: "true"
+                - cell "是" [ref=e232]:
+                  - generic [ref=e235]: 是
+                - cell "是否开启验证码功能" [ref=e236]:
+                  - generic [ref=e237]: 是否开启验证码功能
+                - cell "编辑 删除" [ref=e238]:
+                  - generic [ref=e239]:
+                    - button "编辑" [ref=e240] [cursor=pointer]:
+                      - generic [ref=e241]: 编辑
+                    - button "删除" [ref=e242] [cursor=pointer]:
+                      - generic [ref=e243]: 删除
+              - row "Select this row 5 用户登录-黑名单列表 sys.login.blackIPList 是 设置登录IP黑名单限制 编辑 删除" [ref=e244]:
+                - cell "Select this row" [ref=e245]:
+                  - generic "Select this row" [ref=e247] [cursor=pointer]:
+                    - generic [ref=e248]:
+                      - checkbox "Select this row"
+                - cell "5" [ref=e250]:
+                  - generic [ref=e251]: "5"
+                - cell "用户登录-黑名单列表" [ref=e252]:
+                  - generic [ref=e253]: 用户登录-黑名单列表
+                - cell "sys.login.blackIPList" [ref=e254]:
+                  - generic [ref=e255]: sys.login.blackIPList
+                - cell [ref=e256]
+                - cell "是" [ref=e257]:
+                  - generic [ref=e260]: 是
+                - cell "设置登录IP黑名单限制" [ref=e261]:
+                  - generic [ref=e262]: 设置登录IP黑名单限制
+                - cell "编辑 删除" [ref=e263]:
+                  - generic [ref=e264]:
+                    - button "编辑" [ref=e265] [cursor=pointer]:
+                      - generic [ref=e266]: 编辑
+                    - button "删除" [ref=e267] [cursor=pointer]:
+                      - generic [ref=e268]: 删除
+        - generic [ref=e271]:
+          - generic [ref=e272]: Total 18
+          - generic [ref=e275] [cursor=pointer]:
+            - generic:
+              - combobox [ref=e277]
+              - generic [ref=e278]: 10/page
+            - img [ref=e281]
+          - button "Go to previous page" [disabled] [ref=e283]:
+            - generic:
+              - img
+          - list [ref=e284]:
+            - listitem "page 1" [ref=e285]: "1"
+            - listitem "page 2" [ref=e286] [cursor=pointer]: "2"
+          - button "Go to next page" [ref=e287] [cursor=pointer]:
+            - generic:
+              - img

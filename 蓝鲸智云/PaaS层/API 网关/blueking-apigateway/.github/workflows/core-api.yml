@@ -1,0 +1,47 @@
+name: core-api ci
+
+on:
+  push:
+    branches: [ master, pre_*, ft_*, release/* ]
+    paths: ['src/core-api/**']
+  pull_request:
+    branches: [ master, pre_*, ft_*, release/* ]
+    paths: ['src/core-api/**']
+
+jobs:
+  build:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest]
+
+    steps:
+    - uses: actions/checkout@v6
+
+    - name: Set up Go
+      uses: actions/setup-go@v6
+      with:
+        go-version: '1.25'
+        cache-dependency-path: src/core-api/go.sum
+
+    - name: Build
+      run: make build
+      working-directory: src/core-api
+
+    - name: Lint
+      uses: golangci/golangci-lint-action@v9
+      with:
+        version: v2.11
+        working-directory: src/core-api
+
+    - name: Aqua Security Trivy
+      uses: aquasecurity/trivy-action@v0.35.0
+      continue-on-error: true
+      with:
+        scan-type: 'fs'
+        scan-ref: 'src/core-api'
+
+    - name: Test
+      run: make dep && make test
+      working-directory: src/core-api

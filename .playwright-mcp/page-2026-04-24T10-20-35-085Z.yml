@@ -1,0 +1,140 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]: ZVOPS
+    - menubar [ref=e6]:
+      - menuitem "运维操作" [expanded] [ref=e7]:
+        - generic [ref=e8] [cursor=pointer]:
+          - generic [ref=e9]: 运维操作
+          - img [ref=e11]
+        - menu [ref=e13]:
+          - menuitem "01 配置管理" [ref=e14] [cursor=pointer]
+          - menuitem "02 监控中心" [ref=e15] [cursor=pointer]
+          - menuitem "03 作业管理" [ref=e16] [cursor=pointer]
+      - menuitem "业务管理" [ref=e17]:
+        - generic [ref=e18] [cursor=pointer]:
+          - generic [ref=e19]: 业务管理
+          - img [ref=e21]
+      - menuitem "系统管理" [ref=e23]:
+        - generic [ref=e24] [cursor=pointer]:
+          - generic [ref=e25]: 系统管理
+          - img [ref=e27]
+      - menuitem "日志管理" [ref=e29]:
+        - generic [ref=e30] [cursor=pointer]:
+          - generic [ref=e31]: 日志管理
+          - img [ref=e33]
+  - generic [ref=e35]:
+    - generic [ref=e36]:
+      - navigation "Breadcrumb" [ref=e38]:
+        - generic [ref=e39]:
+          - link "首页" [ref=e40]
+          - text: /
+        - generic [ref=e41]:
+          - link "配置管理" [ref=e42]
+          - text: /
+        - link "仪表盘" [ref=e44]
+      - generic [ref=e45]:
+        - generic [ref=e46] [cursor=pointer]: ADMIN
+        - generic [ref=e47] [cursor=pointer]: A
+    - main [ref=e48]:
+      - generic [ref=e49]:
+        - generic [ref=e53] [cursor=pointer]:
+          - generic [ref=e54]: 3,860
+          - generic [ref=e55]: 总资产
+        - generic [ref=e59] [cursor=pointer]:
+          - generic [ref=e60]: 2,940
+          - generic [ref=e61]: 运行中
+        - generic [ref=e65] [cursor=pointer]:
+          - generic [ref=e66]: "120"
+          - generic [ref=e67]: 待分配
+        - generic [ref=e71] [cursor=pointer]:
+          - generic [ref=e72]: "45"
+          - generic [ref=e73]: 保修预警
+      - generic [ref=e74]:
+        - generic [ref=e76]:
+          - generic [ref=e77]: 资产分类分布
+          - table [ref=e81]:
+            - rowgroup [ref=e82]:
+              - row "物理服务器 1,940 (50%)" [ref=e83]:
+                - cell "物理服务器" [ref=e84]
+                - cell "1,940 (50%)" [ref=e85]
+              - row "虚拟机 776 (20%)" [ref=e86]:
+                - cell "虚拟机" [ref=e87]
+                - cell "776 (20%)" [ref=e88]
+              - row "集中式存储 620 (16%)" [ref=e89]:
+                - cell "集中式存储" [ref=e90]
+                - cell "620 (16%)" [ref=e91]
+              - row "网络设备 524 (14%)" [ref=e92]:
+                - cell "网络设备" [ref=e93]
+                - cell "524 (14%)" [ref=e94]
+        - generic [ref=e96]:
+          - generic [ref=e97]: 状态分布
+          - generic [ref=e99]:
+            - progressbar [ref=e100]:
+              - generic [ref=e104]: 已上架
+            - progressbar [ref=e105]:
+              - generic [ref=e109]: 待入库
+            - progressbar [ref=e110]:
+              - generic [ref=e114]: 待分配
+            - progressbar [ref=e115]:
+              - generic [ref=e119]: 维护中
+            - progressbar [ref=e120]:
+              - generic [ref=e124]: 维修中
+            - progressbar [ref=e125]:
+              - generic [ref=e129]: 其他
+      - generic [ref=e130]:
+        - generic [ref=e132]:
+          - generic [ref=e133]: 最近变更
+          - list [ref=e135]:
+            - listitem [ref=e136]:
+              - generic [ref=e139]:
+                - generic [ref=e140]: A001 web-server-01 状态变更：仓库暂存 → 已上架
+                - generic [ref=e141]: 10:32
+            - listitem [ref=e142]:
+              - generic [ref=e145]:
+                - generic [ref=e146]: 新资产 A0860 storage-dell-05 导入完成
+                - generic [ref=e147]: 09:15
+            - listitem [ref=e148]:
+              - generic [ref=e151]:
+                - generic [ref=e152]: A0423 db-slave-03 状态变更：已上架 → 维修中
+                - generic [ref=e153]: 08:47
+            - listitem [ref=e154]:
+              - generic [ref=e156]:
+                - generic [ref=e157]: SNMP 发现任务完成：新增 3 台设备
+                - generic [ref=e158]: 08:20
+        - generic [ref=e160]:
+          - generic [ref=e161]: 保修预警
+          - generic [ref=e164]:
+            - table [ref=e166]:
+              - rowgroup [ref=e170]:
+                - row "资产 状态" [ref=e171]:
+                  - columnheader "资产" [ref=e172]:
+                    - generic [ref=e173]: 资产
+                  - columnheader "状态" [ref=e174]:
+                    - generic [ref=e175]: 状态
+            - table [ref=e180]:
+              - rowgroup [ref=e184]:
+                - row "A0156 core-switch-02 (华为 S12700) 已过期 12 天" [ref=e185]:
+                  - cell "A0156 core-switch-02 (华为 S12700)" [ref=e186]:
+                    - generic [ref=e187]: A0156 core-switch-02 (华为 S12700)
+                  - cell "已过期 12 天" [ref=e188]:
+                    - generic [ref=e191]: 已过期 12 天
+                - row "A0203 rack-server-18 (Dell R750) 剩余 8 天" [ref=e192]:
+                  - cell "A0203 rack-server-18 (Dell R750)" [ref=e193]:
+                    - generic [ref=e194]: A0203 rack-server-18 (Dell R750)
+                  - cell "剩余 8 天" [ref=e195]:
+                    - generic [ref=e198]: 剩余 8 天
+                - row "A0301 storage-emc-03 (Dell EMC) 剩余 15 天" [ref=e199]:
+                  - cell "A0301 storage-emc-03 (Dell EMC)" [ref=e200]:
+                    - generic [ref=e201]: A0301 storage-emc-03 (Dell EMC)
+                  - cell "剩余 15 天" [ref=e202]:
+                    - generic [ref=e205]: 剩余 15 天
+                - row "A0410 firewall-02 (Palo Alto) 剩余 22 天" [ref=e206]:
+                  - cell "A0410 firewall-02 (Palo Alto)" [ref=e207]:
+                    - generic [ref=e208]: A0410 firewall-02 (Palo Alto)
+                  - cell "剩余 22 天" [ref=e209]:
+                    - generic [ref=e212]: 剩余 22 天
+                - row "A0589 blade-server-07 (HPE) 剩余 28 天" [ref=e213]:
+                  - cell "A0589 blade-server-07 (HPE)" [ref=e214]:
+                    - generic [ref=e215]: A0589 blade-server-07 (HPE)
+                  - cell "剩余 28 天" [ref=e216]:
+                    - generic [ref=e219]: 剩余 28 天

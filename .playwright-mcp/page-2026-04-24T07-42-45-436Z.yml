@@ -1,0 +1,244 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]: ZVOPS
+    - menubar [ref=e6]:
+      - menuitem "Operations" [ref=e7]:
+        - generic [ref=e8] [cursor=pointer]:
+          - generic [ref=e9]: Operations
+          - img [ref=e11]
+      - menuitem "Management" [ref=e13]:
+        - generic [ref=e14] [cursor=pointer]:
+          - generic [ref=e15]: Management
+          - img [ref=e17]
+      - menuitem "System" [expanded] [ref=e19]:
+        - generic [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: System
+          - img [ref=e23]
+        - menu [ref=e25]:
+          - menuitem "用户管理" [ref=e26] [cursor=pointer]
+          - menuitem "角色管理" [ref=e27] [cursor=pointer]
+          - menuitem "菜单管理" [ref=e28] [cursor=pointer]
+          - menuitem "更多" [ref=e29]:
+            - generic [ref=e30] [cursor=pointer]:
+              - generic [ref=e31]: 更多
+              - img [ref=e33]
+      - menuitem "Logs" [ref=e35]:
+        - generic [ref=e36] [cursor=pointer]:
+          - generic [ref=e37]: Logs
+          - img [ref=e39]
+  - generic [ref=e41]:
+    - generic [ref=e42]:
+      - navigation "Breadcrumb" [ref=e44]:
+        - generic [ref=e45]:
+          - link "首页" [ref=e46]
+          - text: /
+        - generic [ref=e47]:
+          - link "系统管理" [ref=e48]
+          - text: /
+        - link "菜单管理" [ref=e50]
+      - generic [ref=e51]:
+        - generic [ref=e52]: ADMIN
+        - generic [ref=e53]: A
+    - main [ref=e54]:
+      - generic [ref=e56]:
+        - generic [ref=e57]:
+          - generic [ref=e58]:
+            - textbox "菜单名称" [ref=e61]
+            - generic [ref=e63] [cursor=pointer]:
+              - generic:
+                - combobox [ref=e65]
+                - generic [ref=e66]: 状态
+              - img [ref=e69]
+            - button "搜索" [ref=e71] [cursor=pointer]:
+              - generic [ref=e72]: 搜索
+          - generic [ref=e73]:
+            - button "新增" [ref=e74] [cursor=pointer]:
+              - generic [ref=e75]: 新增
+            - button "展开/折叠" [ref=e76] [cursor=pointer]:
+              - generic [ref=e77]: 展开/折叠
+        - generic [ref=e79]:
+          - table [ref=e81]:
+            - rowgroup [ref=e90]:
+              - row "菜单名称 图标 排序 权限标识 类型 状态 操作" [ref=e91]:
+                - columnheader "菜单名称" [ref=e92]:
+                  - generic [ref=e93]: 菜单名称
+                - columnheader "图标" [ref=e94]:
+                  - generic [ref=e95]: 图标
+                - columnheader "排序" [ref=e96]:
+                  - generic [ref=e97]: 排序
+                - columnheader "权限标识" [ref=e98]:
+                  - generic [ref=e99]: 权限标识
+                - columnheader "类型" [ref=e100]:
+                  - generic [ref=e101]: 类型
+                - columnheader "状态" [ref=e102]:
+                  - generic [ref=e103]: 状态
+                - columnheader "操作" [ref=e104]:
+                  - generic [ref=e105]: 操作
+          - table [ref=e110]:
+            - rowgroup [ref=e119]:
+              - row "Collapse this row CMDB Monitor 1 目录 正常 新增 编辑 删除" [ref=e120]:
+                - cell "Collapse this row CMDB" [ref=e121]:
+                  - generic [ref=e122]:
+                    - button "Collapse this row" [expanded] [ref=e123] [cursor=pointer]:
+                      - img [ref=e125]
+                    - text: CMDB
+                - cell "Monitor" [ref=e127]:
+                  - generic [ref=e128]: Monitor
+                - cell "1" [ref=e129]:
+                  - generic [ref=e130]: "1"
+                - cell [ref=e131]
+                - cell "目录" [ref=e132]:
+                  - generic [ref=e135]: 目录
+                - cell "正常" [ref=e136]:
+                  - generic [ref=e139]: 正常
+                - cell "新增 编辑 删除" [ref=e140]:
+                  - generic [ref=e141]:
+                    - button "新增" [ref=e142] [cursor=pointer]:
+                      - generic [ref=e143]: 新增
+                    - button "编辑" [ref=e144] [cursor=pointer]:
+                      - generic [ref=e145]: 编辑
+                    - button "删除" [ref=e146] [cursor=pointer]:
+                      - generic [ref=e147]: 删除
+              - row "资产管理 1 cmdb:asset:query 菜单 正常 新增 编辑 删除" [ref=e148]:
+                - cell "资产管理" [ref=e149]:
+                  - generic [ref=e150]: 资产管理
+                - cell [ref=e152]
+                - cell "1" [ref=e153]:
+                  - generic [ref=e154]: "1"
+                - cell "cmdb:asset:query" [ref=e155]:
+                  - generic [ref=e156]: cmdb:asset:query
+                - cell "菜单" [ref=e157]:
+                  - generic [ref=e160]: 菜单
+                - cell "正常" [ref=e161]:
+                  - generic [ref=e164]: 正常
+                - cell "新增 编辑 删除" [ref=e165]:
+                  - generic [ref=e166]:
+                    - button "新增" [ref=e167] [cursor=pointer]:
+                      - generic [ref=e168]: 新增
+                    - button "编辑" [ref=e169] [cursor=pointer]:
+                      - generic [ref=e170]: 编辑
+                    - button "删除" [ref=e171] [cursor=pointer]:
+                      - generic [ref=e172]: 删除
+              - row "位置管理 2 cmdb:location:query 菜单 正常 新增 编辑 删除" [ref=e173]:
+                - cell "位置管理" [ref=e174]:
+                  - generic [ref=e175]: 位置管理
+                - cell [ref=e177]
+                - cell "2" [ref=e178]:
+                  - generic [ref=e179]: "2"
+                - cell "cmdb:location:query" [ref=e180]:
+                  - generic [ref=e181]: cmdb:location:query
+                - cell "菜单" [ref=e182]:
+                  - generic [ref=e185]: 菜单
+                - cell "正常" [ref=e186]:
+                  - generic [ref=e189]: 正常
+                - cell "新增 编辑 删除" [ref=e190]:
+                  - generic [ref=e191]:
+                    - button "新增" [ref=e192] [cursor=pointer]:
+                      - generic [ref=e193]: 新增
+                    - button "编辑" [ref=e194] [cursor=pointer]:
+                      - generic [ref=e195]: 编辑
+                    - button "删除" [ref=e196] [cursor=pointer]:
+                      - generic [ref=e197]: 删除
+              - row "Collapse this row 系统管理 Setting 2 目录 正常 新增 编辑 删除" [ref=e198]:
+                - cell "Collapse this row 系统管理" [ref=e199]:
+                  - generic [ref=e200]:
+                    - button "Collapse this row" [expanded] [ref=e201] [cursor=pointer]:
+                      - img [ref=e203]
+                    - text: 系统管理
+                - cell "Setting" [ref=e205]:
+                  - generic [ref=e206]: Setting
+                - cell "2" [ref=e207]:
+                  - generic [ref=e208]: "2"
+                - cell [ref=e209]
+                - cell "目录" [ref=e210]:
+                  - generic [ref=e213]: 目录
+                - cell "正常" [ref=e214]:
+                  - generic [ref=e217]: 正常
+                - cell "新增 编辑 删除" [ref=e218]:
+                  - generic [ref=e219]:
+                    - button "新增" [ref=e220] [cursor=pointer]:
+                      - generic [ref=e221]: 新增
+                    - button "编辑" [ref=e222] [cursor=pointer]:
+                      - generic [ref=e223]: 编辑
+                    - button "删除" [ref=e224] [cursor=pointer]:
+                      - generic [ref=e225]: 删除
+              - row "用户管理 1 sys:user:query 菜单 正常 新增 编辑 删除" [ref=e226]:
+                - cell "用户管理" [ref=e227]:
+                  - generic [ref=e228]: 用户管理
+                - cell [ref=e230]
+                - cell "1" [ref=e231]:
+                  - generic [ref=e232]: "1"
+                - cell "sys:user:query" [ref=e233]:
+                  - generic [ref=e234]: sys:user:query
+                - cell "菜单" [ref=e235]:
+                  - generic [ref=e238]: 菜单
+                - cell "正常" [ref=e239]:
+                  - generic [ref=e242]: 正常
+                - cell "新增 编辑 删除" [ref=e243]:
+                  - generic [ref=e244]:
+                    - button "新增" [ref=e245] [cursor=pointer]:
+                      - generic [ref=e246]: 新增
+                    - button "编辑" [ref=e247] [cursor=pointer]:
+                      - generic [ref=e248]: 编辑
+                    - button "删除" [ref=e249] [cursor=pointer]:
+                      - generic [ref=e250]: 删除
+              - row "角色管理 2 sys:role:query 菜单 正常 新增 编辑 删除" [ref=e251]:
+                - cell "角色管理" [ref=e252]:
+                  - generic [ref=e253]: 角色管理
+                - cell [ref=e255]
+                - cell "2" [ref=e256]:
+                  - generic [ref=e257]: "2"
+                - cell "sys:role:query" [ref=e258]:
+                  - generic [ref=e259]: sys:role:query
+                - cell "菜单" [ref=e260]:
+                  - generic [ref=e263]: 菜单
+                - cell "正常" [ref=e264]:
+                  - generic [ref=e267]: 正常
+                - cell "新增 编辑 删除" [ref=e268]:
+                  - generic [ref=e269]:
+                    - button "新增" [ref=e270] [cursor=pointer]:
+                      - generic [ref=e271]: 新增
+                    - button "编辑" [ref=e272] [cursor=pointer]:
+                      - generic [ref=e273]: 编辑
+                    - button "删除" [ref=e274] [cursor=pointer]:
+                      - generic [ref=e275]: 删除
+              - row "菜单管理 3 sys:menu:query 菜单 正常 新增 编辑 删除" [ref=e276]:
+                - cell "菜单管理" [ref=e277]:
+                  - generic [ref=e278]: 菜单管理
+                - cell [ref=e280]
+                - cell "3" [ref=e281]:
+                  - generic [ref=e282]: "3"
+                - cell "sys:menu:query" [ref=e283]:
+                  - generic [ref=e284]: sys:menu:query
+                - cell "菜单" [ref=e285]:
+                  - generic [ref=e288]: 菜单
+                - cell "正常" [ref=e289]:
+                  - generic [ref=e292]: 正常
+                - cell "新增 编辑 删除" [ref=e293]:
+                  - generic [ref=e294]:
+                    - button "新增" [ref=e295] [cursor=pointer]:
+                      - generic [ref=e296]: 新增
+                    - button "编辑" [ref=e297] [cursor=pointer]:
+                      - generic [ref=e298]: 编辑
+                    - button "删除" [ref=e299] [cursor=pointer]:
+                      - generic [ref=e300]: 删除
+              - row "系统监控 DataLine 3 目录 正常 新增 编辑 删除" [ref=e301]:
+                - cell "系统监控" [ref=e302]:
+                  - generic [ref=e303]: 系统监控
+                - cell "DataLine" [ref=e304]:
+                  - generic [ref=e305]: DataLine
+                - cell "3" [ref=e306]:
+                  - generic [ref=e307]: "3"
+                - cell [ref=e308]
+                - cell "目录" [ref=e309]:
+                  - generic [ref=e312]: 目录
+                - cell "正常" [ref=e313]:
+                  - generic [ref=e316]: 正常
+                - cell "新增 编辑 删除" [ref=e317]:
+                  - generic [ref=e318]:
+                    - button "新增" [ref=e319] [cursor=pointer]:
+                      - generic [ref=e320]: 新增
+                    - button "编辑" [ref=e321] [cursor=pointer]:
+                      - generic [ref=e322]: 编辑
+                    - button "删除" [ref=e323] [cursor=pointer]:
+                      - generic [ref=e324]: 删除

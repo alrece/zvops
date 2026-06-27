@@ -1,0 +1,198 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]: ZVOPS
+    - menubar [ref=e6]:
+      - menuitem "运维操作" [ref=e7]:
+        - generic [ref=e8] [cursor=pointer]:
+          - generic [ref=e9]: 运维操作
+          - img [ref=e11]
+      - menuitem "业务管理" [ref=e13]:
+        - generic [ref=e14] [cursor=pointer]:
+          - generic [ref=e15]: 业务管理
+          - img [ref=e17]
+      - menuitem "系统管理" [expanded] [ref=e19]:
+        - generic [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: 系统管理
+          - img [ref=e23]
+        - menu [ref=e25]:
+          - menuitem "用户管理" [ref=e26] [cursor=pointer]
+          - menuitem "角色管理" [ref=e27] [cursor=pointer]
+          - menuitem "菜单管理" [ref=e28] [cursor=pointer]
+          - menuitem "更多" [ref=e29]:
+            - generic [ref=e30] [cursor=pointer]:
+              - generic [ref=e31]: 更多
+              - img [ref=e33]
+      - menuitem "日志管理" [ref=e35]:
+        - generic [ref=e36] [cursor=pointer]:
+          - generic [ref=e37]: 日志管理
+          - img [ref=e39]
+  - generic [ref=e41]:
+    - generic [ref=e42]:
+      - navigation "Breadcrumb" [ref=e44]:
+        - generic [ref=e45]:
+          - link "首页" [ref=e46]
+          - text: /
+        - generic [ref=e47]:
+          - link "系统管理" [ref=e48]
+          - text: /
+        - generic [ref=e49]:
+          - link "角色管理" [ref=e50]
+          - text: /
+        - link "新增角色" [ref=e52]
+      - generic [ref=e53]:
+        - generic [ref=e54] [cursor=pointer]: ADMIN
+        - generic [ref=e55] [cursor=pointer]: A
+    - main [ref=e56]:
+      - generic [ref=e58]:
+        - generic [ref=e61]:
+          - button "Back Back" [ref=e62] [cursor=pointer]:
+            - generic "Back" [ref=e63]:
+              - img [ref=e65]
+            - generic [ref=e68]: Back
+          - separator [ref=e69]
+          - generic [ref=e70]: 新增角色
+        - generic [ref=e71]:
+          - generic [ref=e72]:
+            - generic [ref=e74]:
+              - generic [ref=e75]: "* 角色名称"
+              - textbox "* 角色名称" [ref=e79]:
+                - /placeholder: 请输入角色名称
+            - generic [ref=e81]:
+              - generic [ref=e82]: "* 权限字符"
+              - textbox "* 权限字符" [ref=e86]:
+                - /placeholder: 请输入权限字符
+          - generic [ref=e87]:
+            - generic [ref=e89]:
+              - generic [ref=e90]: 角色排序
+              - generic [ref=e92]:
+                - button "decrease number" [ref=e93]:
+                  - img [ref=e95]
+                - button "increase number" [ref=e97] [cursor=pointer]:
+                  - img [ref=e99]
+                - spinbutton "角色排序" [ref=e103]: "1"
+            - generic [ref=e105]:
+              - generic [ref=e106]: 状态
+              - radiogroup "状态" [ref=e108]:
+                - generic [ref=e109] [cursor=pointer]:
+                  - radio "正常" [checked] [ref=e111]
+                  - generic [ref=e113]: 正常
+                - generic [ref=e114] [cursor=pointer]:
+                  - radio "停用" [ref=e116]
+                  - generic [ref=e118]: 停用
+          - group "菜单权限" [ref=e119]:
+            - generic [ref=e120]: 菜单权限
+            - tree [ref=e122]:
+              - treeitem "配置管理" [expanded] [ref=e123]:
+                - generic [ref=e124] [cursor=pointer]:
+                  - img [ref=e126]
+                  - generic [ref=e129]:
+                    - checkbox
+                  - generic [ref=e131]: 配置管理
+                - group [ref=e132]:
+                  - treeitem "资产管理" [expanded] [ref=e133]:
+                    - generic [ref=e134] [cursor=pointer]:
+                      - generic [ref=e136]:
+                        - checkbox
+                      - generic [ref=e138]: 资产管理
+                    - group
+                  - treeitem "位置管理" [expanded] [ref=e139]:
+                    - generic [ref=e140] [cursor=pointer]:
+                      - generic [ref=e142]:
+                        - checkbox
+                      - generic [ref=e144]: 位置管理
+                    - group
+                  - treeitem "自动发现" [expanded] [ref=e145]:
+                    - generic [ref=e146] [cursor=pointer]:
+                      - generic [ref=e148]:
+                        - checkbox
+                      - generic [ref=e150]: 自动发现
+                    - group
+                  - treeitem "数据导入" [expanded] [ref=e151]:
+                    - generic [ref=e152] [cursor=pointer]:
+                      - generic [ref=e154]:
+                        - checkbox
+                      - generic [ref=e156]: 数据导入
+                    - group
+              - treeitem "系统管理" [expanded] [ref=e157]:
+                - generic [ref=e158] [cursor=pointer]:
+                  - img [ref=e160]
+                  - generic [ref=e163]:
+                    - checkbox
+                  - generic [ref=e165]: 系统管理
+                - group [ref=e166]:
+                  - treeitem "用户管理" [expanded] [ref=e167]:
+                    - generic [ref=e168] [cursor=pointer]:
+                      - generic [ref=e170]:
+                        - checkbox
+                      - generic [ref=e172]: 用户管理
+                    - group
+                  - treeitem "角色管理" [expanded] [ref=e173]:
+                    - generic [ref=e174] [cursor=pointer]:
+                      - generic [ref=e176]:
+                        - checkbox
+                      - generic [ref=e178]: 角色管理
+                    - group
+                  - treeitem "菜单管理" [expanded] [ref=e179]:
+                    - generic [ref=e180] [cursor=pointer]:
+                      - generic [ref=e182]:
+                        - checkbox
+                      - generic [ref=e184]: 菜单管理
+                    - group
+                  - treeitem "部门管理" [expanded] [ref=e185]:
+                    - generic [ref=e186] [cursor=pointer]:
+                      - generic [ref=e188]:
+                        - checkbox
+                      - generic [ref=e190]: 部门管理
+                    - group
+                  - treeitem "系统配置" [expanded] [ref=e191]:
+                    - generic [ref=e192] [cursor=pointer]:
+                      - generic [ref=e194]:
+                        - checkbox
+                      - generic [ref=e196]: 系统配置
+                    - group
+                  - treeitem "字典管理" [expanded] [ref=e197]:
+                    - generic [ref=e198] [cursor=pointer]:
+                      - generic [ref=e200]:
+                        - checkbox
+                      - generic [ref=e202]: 字典管理
+                    - group
+              - treeitem "日志管理" [expanded] [ref=e203]:
+                - generic [ref=e204] [cursor=pointer]:
+                  - img [ref=e206]
+                  - generic [ref=e209]:
+                    - checkbox
+                  - generic [ref=e211]: 日志管理
+                - group [ref=e212]:
+                  - treeitem "操作日志" [expanded] [ref=e213]:
+                    - generic [ref=e214] [cursor=pointer]:
+                      - generic [ref=e216]:
+                        - checkbox
+                      - generic [ref=e218]: 操作日志
+                    - group
+                  - treeitem "登录日志" [expanded] [ref=e219]:
+                    - generic [ref=e220] [cursor=pointer]:
+                      - generic [ref=e222]:
+                        - checkbox
+                      - generic [ref=e224]: 登录日志
+                    - group
+              - treeitem "审计中心" [expanded] [ref=e225]:
+                - generic [ref=e226] [cursor=pointer]:
+                  - img [ref=e228]
+                  - generic [ref=e231]:
+                    - checkbox
+                  - generic [ref=e233]: 审计中心
+                - group [ref=e234]:
+                  - treeitem "审计日志" [expanded] [ref=e235]:
+                    - generic [ref=e236] [cursor=pointer]:
+                      - generic [ref=e238]:
+                        - checkbox
+                      - generic [ref=e240]: 审计日志
+                    - group
+          - generic [ref=e241]:
+            - generic [ref=e242]: 备注
+            - textbox "备注" [ref=e245]
+          - generic [ref=e247]:
+            - button "提交" [ref=e248] [cursor=pointer]:
+              - generic [ref=e249]: 提交
+            - button "取消" [ref=e250] [cursor=pointer]:
+              - generic [ref=e251]: 取消

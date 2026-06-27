@@ -1,0 +1,89 @@
+<template>
+    <bk-dialog
+        class="confirm-dialog"
+        theme="primary"
+        width="1100"
+        :title="isTitle"
+        :value="isShow"
+        :loading="isLoading"
+        @confirm="confirm"
+        @after-leave="cancel">
+        <h5 class="confirm-title">{{ isTips }}</h5>
+        <monaco
+            read-only
+            language="sql"
+            :height="500"
+            :value="sql"
+        ></monaco>
+    </bk-dialog>
+</template>
+
+<script lang="ts">
+    import { ref, defineComponent } from 'vue'
+    import monaco from '@/components/monaco.vue'
+    import router from '@/router'
+
+    export default defineComponent({
+        components: {
+            monaco
+        },
+
+        props: {
+            isShow: {
+                type: Boolean
+            },
+            sql: {
+                type: String
+            },
+            isLoading: {
+                type: Boolean,
+                default: false
+            },
+            title: {
+                type: String,
+                default: ''
+            },
+            tips: {
+                type: String,
+                default: ''
+            }
+        },
+
+        setup (props, { emit }) {
+            const isTitle = props.title || ref(window.i18n.t('确认提交'))
+            const isTips = props.tips
+                || router?.currentRoute?.query?.thirdPartDBId
+                ? ref(window.i18n.t('执行的 SQL 内容：'))
+                : ref(window.i18n.t('执行的 SQL 内容：（提交后将会在下次部署的时候执行该 SQL，且不可更改。请确认后再提交）'))
+            const confirm = () => {
+                emit('confirm')
+            }
+
+            const cancel = () => {
+                emit('update:isShow', false)
+            }
+
+            return {
+                isTitle,
+                isTips,
+                confirm,
+                cancel
+                
+            }
+        }
+    })
+</script>
+
+<style lang="postcss">
+    .confirm-dialog {
+        .confirm-title {
+            line-height: 22px;
+            color: #313238;
+            margin: 0 0 14px;
+            font-size: 14px;
+        }
+        .bk-dialog {
+            top: calc(50vh - 360px);
+        }
+    }
+</style>

@@ -1,0 +1,222 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]: ZVOPS
+    - menubar [ref=e6]:
+      - menuitem "Operations" [ref=e7]:
+        - generic [ref=e8] [cursor=pointer]:
+          - generic [ref=e9]: Operations
+          - img [ref=e11]
+      - menuitem "Management" [ref=e13]:
+        - generic [ref=e14] [cursor=pointer]:
+          - generic [ref=e15]: Management
+          - img [ref=e17]
+      - menuitem "System" [expanded] [ref=e19]:
+        - generic [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: System
+          - img [ref=e23]
+        - menu [ref=e25]:
+          - menuitem "用户管理" [ref=e26] [cursor=pointer]
+          - menuitem "角色管理" [ref=e27] [cursor=pointer]
+          - menuitem "菜单管理" [ref=e28] [cursor=pointer]
+          - menuitem "更多" [expanded] [ref=e29]:
+            - generic [ref=e30] [cursor=pointer]:
+              - generic [ref=e31]: 更多
+              - img [ref=e33]
+            - menu [ref=e35]:
+              - menuitem "部门管理" [ref=e36] [cursor=pointer]
+              - menuitem "系统配置" [ref=e37] [cursor=pointer]
+              - menuitem "字典管理" [ref=e38] [cursor=pointer]
+      - menuitem "Logs" [ref=e39]:
+        - generic [ref=e40] [cursor=pointer]:
+          - generic [ref=e41]: Logs
+          - img [ref=e43]
+  - generic [ref=e45]:
+    - generic [ref=e46]:
+      - navigation "Breadcrumb" [ref=e48]:
+        - generic [ref=e49]:
+          - link "首页" [ref=e50]
+          - text: /
+        - generic [ref=e51]:
+          - link "系统管理" [ref=e52]
+          - text: /
+        - link "字典管理" [ref=e54]
+      - generic [ref=e55]:
+        - generic [ref=e56]: ADMIN
+        - generic [ref=e57]: A
+    - main [ref=e58]:
+      - generic [ref=e59]:
+        - generic [ref=e61]:
+          - generic [ref=e63]:
+            - generic [ref=e64]: 字典类型
+            - button "新增" [ref=e65] [cursor=pointer]:
+              - generic [ref=e66]: 新增
+          - generic [ref=e67]:
+            - textbox "搜索字典名称/键名" [ref=e70]
+            - generic [ref=e72]:
+              - table [ref=e74]:
+                - rowgroup [ref=e78]:
+                  - row "字典名称 字典键名" [ref=e79]:
+                    - columnheader "字典名称" [ref=e80]:
+                      - generic [ref=e81]: 字典名称
+                    - columnheader "字典键名" [ref=e82]:
+                      - generic [ref=e83]: 字典键名
+              - table [ref=e88]:
+                - rowgroup [ref=e92]:
+                  - row "资产类型 cmdb_asset_type" [ref=e93]:
+                    - cell "资产类型" [ref=e94]:
+                      - generic [ref=e95]: 资产类型
+                    - cell "cmdb_asset_type" [ref=e96]:
+                      - generic [ref=e97]: cmdb_asset_type
+                  - row "资产状态 cmdb_asset_status" [ref=e98]:
+                    - cell "资产状态" [ref=e99]:
+                      - generic [ref=e100]: 资产状态
+                    - cell "cmdb_asset_status" [ref=e101]:
+                      - generic [ref=e102]: cmdb_asset_status
+                  - row "设备厂商 cmdb_manufacturer" [ref=e103]:
+                    - cell "设备厂商" [ref=e104]:
+                      - generic [ref=e105]: 设备厂商
+                    - cell "cmdb_manufacturer" [ref=e106]:
+                      - generic [ref=e107]: cmdb_manufacturer
+                  - row "操作类型 sys_oper_type" [ref=e108]:
+                    - cell "操作类型" [ref=e109]:
+                      - generic [ref=e110]: 操作类型
+                    - cell "sys_oper_type" [ref=e111]:
+                      - generic [ref=e112]: sys_oper_type
+                  - row "通知类型 sys_notice_type" [ref=e113]:
+                    - cell "通知类型" [ref=e114]:
+                      - generic [ref=e115]: 通知类型
+                    - cell "sys_notice_type" [ref=e116]:
+                      - generic [ref=e117]: sys_notice_type
+                  - row "是否 sys_yes_no" [ref=e118]:
+                    - cell "是否" [ref=e119]:
+                      - generic [ref=e120]: 是否
+                    - cell "sys_yes_no" [ref=e121]:
+                      - generic [ref=e122]: sys_yes_no
+        - generic [ref=e126]:
+          - generic [ref=e127]:
+            - generic [ref=e128]:
+              - textbox "字典标签" [ref=e131]
+              - textbox "字典键值" [ref=e134]
+              - button "搜索" [ref=e135] [cursor=pointer]:
+                - generic [ref=e136]: 搜索
+            - button "新增字典" [ref=e137] [cursor=pointer]:
+              - generic [ref=e138]: 新增字典
+          - generic [ref=e140]:
+            - table [ref=e142]:
+              - rowgroup [ref=e151]:
+                - row "字典编码 字典标签 字典键值 排序 状态 备注 操作" [ref=e152]:
+                  - columnheader "字典编码" [ref=e153]:
+                    - generic [ref=e154]: 字典编码
+                  - columnheader "字典标签" [ref=e155]:
+                    - generic [ref=e156]: 字典标签
+                  - columnheader "字典键值" [ref=e157]:
+                    - generic [ref=e158]: 字典键值
+                  - columnheader "排序" [ref=e159]:
+                    - generic [ref=e160]: 排序
+                  - columnheader "状态" [ref=e161]:
+                    - generic [ref=e162]: 状态
+                  - columnheader "备注" [ref=e163]:
+                    - generic [ref=e164]: 备注
+                  - columnheader "操作" [ref=e165]:
+                    - generic [ref=e166]: 操作
+            - table [ref=e171]:
+              - rowgroup [ref=e180]:
+                - row "1 物理服务器 physical_server 1 正常 机架式/塔式 编辑 删除" [ref=e181]:
+                  - cell "1" [ref=e182]:
+                    - generic [ref=e183]: "1"
+                  - cell "物理服务器" [ref=e184]:
+                    - generic [ref=e185]: 物理服务器
+                  - cell "physical_server" [ref=e186]:
+                    - generic [ref=e187]: physical_server
+                  - cell "1" [ref=e188]:
+                    - generic [ref=e189]: "1"
+                  - cell "正常" [ref=e190]:
+                    - generic [ref=e193]: 正常
+                  - cell "机架式/塔式" [ref=e194]:
+                    - generic [ref=e195]: 机架式/塔式
+                  - cell "编辑 删除" [ref=e196]:
+                    - generic [ref=e197]:
+                      - button "编辑" [ref=e198] [cursor=pointer]:
+                        - generic [ref=e199]: 编辑
+                      - button "删除" [ref=e200] [cursor=pointer]:
+                        - generic [ref=e201]: 删除
+                - row "2 虚拟服务器 virtual_server 2 正常 VM/容器 编辑 删除" [ref=e202]:
+                  - cell "2" [ref=e203]:
+                    - generic [ref=e204]: "2"
+                  - cell "虚拟服务器" [ref=e205]:
+                    - generic [ref=e206]: 虚拟服务器
+                  - cell "virtual_server" [ref=e207]:
+                    - generic [ref=e208]: virtual_server
+                  - cell "2" [ref=e209]:
+                    - generic [ref=e210]: "2"
+                  - cell "正常" [ref=e211]:
+                    - generic [ref=e214]: 正常
+                  - cell "VM/容器" [ref=e215]:
+                    - generic [ref=e216]: VM/容器
+                  - cell "编辑 删除" [ref=e217]:
+                    - generic [ref=e218]:
+                      - button "编辑" [ref=e219] [cursor=pointer]:
+                        - generic [ref=e220]: 编辑
+                      - button "删除" [ref=e221] [cursor=pointer]:
+                        - generic [ref=e222]: 删除
+                - row "3 存储设备 storage 3 正常 SAN/NAS 编辑 删除" [ref=e223]:
+                  - cell "3" [ref=e224]:
+                    - generic [ref=e225]: "3"
+                  - cell "存储设备" [ref=e226]:
+                    - generic [ref=e227]: 存储设备
+                  - cell "storage" [ref=e228]:
+                    - generic [ref=e229]: storage
+                  - cell "3" [ref=e230]:
+                    - generic [ref=e231]: "3"
+                  - cell "正常" [ref=e232]:
+                    - generic [ref=e235]: 正常
+                  - cell "SAN/NAS" [ref=e236]:
+                    - generic [ref=e237]: SAN/NAS
+                  - cell "编辑 删除" [ref=e238]:
+                    - generic [ref=e239]:
+                      - button "编辑" [ref=e240] [cursor=pointer]:
+                        - generic [ref=e241]: 编辑
+                      - button "删除" [ref=e242] [cursor=pointer]:
+                        - generic [ref=e243]: 删除
+                - row "4 网络设备 network 4 正常 交换机/路由器/防火墙 编辑 删除" [ref=e244]:
+                  - cell "4" [ref=e245]:
+                    - generic [ref=e246]: "4"
+                  - cell "网络设备" [ref=e247]:
+                    - generic [ref=e248]: 网络设备
+                  - cell "network" [ref=e249]:
+                    - generic [ref=e250]: network
+                  - cell "4" [ref=e251]:
+                    - generic [ref=e252]: "4"
+                  - cell "正常" [ref=e253]:
+                    - generic [ref=e256]: 正常
+                  - cell "交换机/路由器/防火墙" [ref=e257]:
+                    - generic [ref=e258]: 交换机/路由器/防火墙
+                  - cell "编辑 删除" [ref=e259]:
+                    - generic [ref=e260]:
+                      - button "编辑" [ref=e261] [cursor=pointer]:
+                        - generic [ref=e262]: 编辑
+                      - button "删除" [ref=e263] [cursor=pointer]:
+                        - generic [ref=e264]: 删除
+                - row "5 其他 other 5 正常 其他类型设备 编辑 删除" [ref=e265]:
+                  - cell "5" [ref=e266]:
+                    - generic [ref=e267]: "5"
+                  - cell "其他" [ref=e268]:
+                    - generic [ref=e269]: 其他
+                  - cell "other" [ref=e270]:
+                    - generic [ref=e271]: other
+                  - cell "5" [ref=e272]:
+                    - generic [ref=e273]: "5"
+                  - cell "正常" [ref=e274]:
+                    - generic [ref=e277]: 正常
+                  - cell "其他类型设备" [ref=e278]:
+                    - generic [ref=e279]: 其他类型设备
+                  - cell "编辑 删除" [ref=e280]:
+                    - generic [ref=e281]:
+                      - button "编辑" [ref=e282] [cursor=pointer]:
+                        - generic [ref=e283]: 编辑
+                      - button "删除" [ref=e284] [cursor=pointer]:
+                        - generic [ref=e285]: 删除
+          - generic [ref=e288]:
+            - generic [ref=e289]: Total 5
+            - list [ref=e290]:
+              - listitem "page 1" [ref=e291]: "1"
